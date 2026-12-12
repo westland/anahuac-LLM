@@ -11,3 +11,5 @@ checkpoints/
 anahuac_six_agents/*.db*
 anahuac_six_agents/minutas/
 anahuac_six_agents/uploads/
+*.db-shm
+*.db-wal
