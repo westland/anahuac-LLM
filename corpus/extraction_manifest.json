@@ -1,0 +1,263 @@
+{
+  "books": [
+    {
+      "book_id": "gim_3e_en",
+      "lang": "en",
+      "title": "Global Innovation Management (3rd Edition)",
+      "pdf_file": "Global_Innovation_Management_3e.pdf",
+      "total_pages": 293,
+      "total_words": 132425,
+      "chapters_extracted": 15,
+      "total_chunks": 190,
+      "lora_training_chunks": 174,
+      "reference_chunks": 16,
+      "chunks_by_type": {
+        "preface": 1,
+        "body": 120,
+        "workout": 15,
+        "case_study": 38,
+        "references": 16
+      },
+      "chapters": [
+        {
+          "chapter_num": 0,
+          "chapter_title": "Preface to the Third Edition",
+          "pdf_pages": "4-6",
+          "book_pages": "iii-v",
+          "word_count": 1035
+        },
+        {
+          "chapter_num": 1,
+          "chapter_title": "Chapter 1: Innovation, Globalization, and Commoditization",
+          "pdf_pages": "7-39",
+          "book_pages": "1-33",
+          "word_count": 16301
+        },
+        {
+          "chapter_num": 2,
+          "chapter_title": "Chapter 2: Components of an Innovation",
+          "pdf_pages": "40-62",
+          "book_pages": "34-56",
+          "word_count": 9707
+        },
+        {
+          "chapter_num": 3,
+          "chapter_title": "Chapter 3: Business Models and Strategy",
+          "pdf_pages": "63-84",
+          "book_pages": "57-78",
+          "word_count": 9018
+        },
+        {
+          "chapter_num": 4,
+          "chapter_title": "Chapter 4: Service Innovations",
+          "pdf_pages": "85-102",
+          "book_pages": "79-96",
+          "word_count": 7766
+        },
+        {
+          "chapter_num": 5,
+          "chapter_title": "Chapter 5: Marketing and Logistic Channel Management",
+          "pdf_pages": "103-122",
+          "book_pages": "97-116",
+          "word_count": 9279
+        },
+        {
+          "chapter_num": 6,
+          "chapter_title": "Chapter 6: Entrance Strategies — Choosing Your Competitive Arena",
+          "pdf_pages": "123-138",
+          "book_pages": "117-132",
+          "word_count": 7100
+        },
+        {
+          "chapter_num": 7,
+          "chapter_title": "Chapter 7: Protecting Your Innovations",
+          "pdf_pages": "139-163",
+          "book_pages": "133-157",
+          "word_count": 12258
+        },
+        {
+          "chapter_num": 8,
+          "chapter_title": "Chapter 8: Technology Dynamics and Disruptive Innovation",
+          "pdf_pages": "164-184",
+          "book_pages": "158-178",
+          "word_count": 9473
+        },
+        {
+          "chapter_num": 9,
+          "chapter_title": "Chapter 9: Financing and Valuation of Innovations",
+          "pdf_pages": "185-202",
+          "book_pages": "179-196",
+          "word_count": 8077
+        },
+        {
+          "chapter_num": 10,
+          "chapter_title": "Chapter 10: Emerging Platforms for Innovation",
+          "pdf_pages": "203-221",
+          "book_pages": "197-215",
+          "word_count": 8786
+        },
+        {
+          "chapter_num": 11,
+          "chapter_title": "Chapter 11: Understanding and Managing Creative People",
+          "pdf_pages": "222-236",
+          "book_pages": "216-230",
+          "word_count": 7254
+        },
+        {
+          "chapter_num": 12,
+          "chapter_title": "Chapter 12: Communities, Networks, and Reputation",
+          "pdf_pages": "237-256",
+          "book_pages": "231-250",
+          "word_count": 8918
+        },
+        {
+          "chapter_num": 13,
+          "chapter_title": "Chapter 13: Society, Government, and Innovation",
+          "pdf_pages": "257-275",
+          "book_pages": "251-269",
+          "word_count": 8746
+        },
+        {
+          "chapter_num": 14,
+          "chapter_title": "Chapter 14: The Agentic Enterprise: Implementing the Innovative Firm with Intelligent Agents and AI",
+          "pdf_pages": "276-293",
+          "book_pages": "270-287",
+          "word_count": 8142
+        }
+      ]
+    },
+    {
+      "book_id": "gim_3e_es",
+      "lang": "es",
+      "title": "Gestión Global de la Innovación (3.ª edición)",
+      "pdf_file": "Gestion_Global_de_la_Innovacion_3e.pdf",
+      "total_pages": 339,
+      "total_words": 176655,
+      "chapters_extracted": 15,
+      "total_chunks": 293,
+      "lora_training_chunks": 277,
+      "reference_chunks": 16,
+      "chunks_by_type": {
+        "preface": 2,
+        "body": 189,
+        "workout": 21,
+        "case_study": 65,
+        "references": 16
+      },
+      "chapters": [
+        {
+          "chapter_num": 0,
+          "chapter_title": "Prefacio a la tercera edición",
+          "pdf_pages": "4-7",
+          "book_pages": "iii-vi",
+          "word_count": 1338
+        },
+        {
+          "chapter_num": 1,
+          "chapter_title": "Capítulo 1: Innovación, globalización y comoditización",
+          "pdf_pages": "8-45",
+          "book_pages": "1-38",
+          "word_count": 20823
+        },
+        {
+          "chapter_num": 2,
+          "chapter_title": "Capítulo 2: Componentes de una innovación",
+          "pdf_pages": "46-71",
+          "book_pages": "39-64",
+          "word_count": 12890
+        },
+        {
+          "chapter_num": 3,
+          "chapter_title": "Capítulo 3: Modelos de negocio y estrategia",
+          "pdf_pages": "72-95",
+          "book_pages": "65-88",
+          "word_count": 11863
+        },
+        {
+          "chapter_num": 4,
+          "chapter_title": "Capítulo 4: Innovaciones en servicios",
+          "pdf_pages": "96-117",
+          "book_pages": "89-110",
+          "word_count": 10795
+        },
+        {
+          "chapter_num": 5,
+          "chapter_title": "Capítulo 5: Gestión de canales de mercadotecnia y logística",
+          "pdf_pages": "118-141",
+          "book_pages": "111-134",
+          "word_count": 12526
+        },
+        {
+          "chapter_num": 6,
+          "chapter_title": "Capítulo 6: Estrategias de entrada: cómo elegir su arena competitiva",
+          "pdf_pages": "142-160",
+          "book_pages": "135-153",
+          "word_count": 9480
+        },
+        {
+          "chapter_num": 7,
+          "chapter_title": "Capítulo 7: Protección de sus innovaciones",
+          "pdf_pages": "161-190",
+          "book_pages": "154-183",
+          "word_count": 16624
+        },
+        {
+          "chapter_num": 8,
+          "chapter_title": "Capítulo 8: Dinámica tecnológica e innovación disruptiva",
+          "pdf_pages": "191-215",
+          "book_pages": "184-208",
+          "word_count": 12924
+        },
+        {
+          "chapter_num": 9,
+          "chapter_title": "Capítulo 9: Financiamiento y valuación de innovaciones",
+          "pdf_pages": "216-236",
+          "book_pages": "209-229",
+          "word_count": 11309
+        },
+        {
+          "chapter_num": 10,
+          "chapter_title": "Capítulo 10: Plataformas emergentes para la innovación",
+          "pdf_pages": "237-258",
+          "book_pages": "230-251",
+          "word_count": 11952
+        },
+        {
+          "chapter_num": 11,
+          "chapter_title": "Capítulo 11: Comprensión y gestión de personas creativas",
+          "pdf_pages": "259-275",
+          "book_pages": "252-268",
+          "word_count": 9309
+        },
+        {
+          "chapter_num": 12,
+          "chapter_title": "Capítulo 12: Comunidades, redes y reputación",
+          "pdf_pages": "276-298",
+          "book_pages": "269-291",
+          "word_count": 11987
+        },
+        {
+          "chapter_num": 13,
+          "chapter_title": "Capítulo 13: Sociedad, gobierno e innovación",
+          "pdf_pages": "299-319",
+          "book_pages": "292-312",
+          "word_count": 11594
+        },
+        {
+          "chapter_num": 14,
+          "chapter_title": "Capítulo 14: La empresa agéntica: implementación de la firma innovadora con agentes inteligentes e IA",
+          "pdf_pages": "320-339",
+          "book_pages": "313-332",
+          "word_count": 10545
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "total_pages": 632,
+    "total_chunks": 483,
+    "lora_training_chunks": 451,
+    "reference_chunks": 32,
+    "total_words": 309080
+  }
+}

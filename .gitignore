@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.gguf
+*.part
+.env
+.colab_stage_token.json
+.deepinfra_config.json
+inegi_unified_dataset/raw/
+outputs/
+checkpoints/
+anahuac_six_agents/*.db*
+anahuac_six_agents/minutas/
+anahuac_six_agents/uploads/

@@ -1,0 +1,30 @@
+# Apple Silicon (Mac Studio M2/M3/M4 Ultra) MLX LoRA Configuration for consumer-llm
+model: "mlx-community/Qwen2.5-7B-Instruct-4bit"
+train: true
+data: "../../dataset/consumer_llm_mlx"
+fine_tune_type: "lora"
+batch_size: 2
+iters: 550
+val_batches: 25
+learning_rate: 1.5e-4
+steps_per_report: 15
+steps_per_eval: 100
+save_every: 100
+max_seq_length: 4096
+grad_checkpoint: true
+adapter_path: "../../outputs/consumer-llm-mlx-adapters"
+mask_prompt: true
+seed: 42
+
+lora_parameters:
+  rank: 32
+  scale: 64.0
+  dropout: 0.0
+  keys:
+    - "self_attn.q_proj"
+    - "self_attn.k_proj"
+    - "self_attn.v_proj"
+    - "self_attn.o_proj"
+    - "mlp.gate_proj"
+    - "mlp.up_proj"
+    - "mlp.down_proj"

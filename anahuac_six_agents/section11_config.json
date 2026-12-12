@@ -1,0 +1,196 @@
+{
+  "status_note": "Ranuras configurables de la Sección 11 (Coordinación Académica). Actualizables en vivo sin modificar código.",
+  "camila_hmw_challenges_catalog": [
+    {
+      "id": "RET-EMP-01",
+      "category": "Emprendimiento",
+      "challenge": "¿Cómo podríamos ayudar a estudiantes universitarios foráneos en Mérida a resolver su alimentación o transporte diario sin gastar más de su presupuesto semanal?"
+    },
+    {
+      "id": "RET-EMP-02",
+      "category": "Emprendimiento",
+      "challenge": "¿Cómo podríamos ayudar a pequeños comercios locales de Yucatán a reducir pérdidas por fallas de clima, energía o inventario sin inversiones complejas?"
+    },
+    {
+      "id": "RET-INN-01",
+      "category": "Innovación",
+      "challenge": "¿Cómo podríamos mejorar el acceso y ahorro de agua o frescura térmica en viviendas de zonas cálidas sin requerir instalaciones costosas?"
+    },
+    {
+      "id": "RET-INN-02",
+      "category": "Innovación",
+      "challenge": "¿Cómo podríamos rediseñar la experiencia de espera y seguimiento en servicios cotidianos locales sin depender únicamente de crear otra app de ventas?"
+    },
+    {
+      "id": "RET-SOC-01",
+      "category": "Emprendimiento Social",
+      "challenge": "¿Cómo podríamos ayudar a adultos mayores o personas con movilidad reducida en nuestra comunidad a realizar trámites o compras cotidianas con seguridad y dignidad?"
+    },
+    {
+      "id": "RET-SOC-02",
+      "category": "Emprendimiento Social",
+      "challenge": "¿Cómo podríamos aprovechar residuos orgánicos, plásticos o textiles de campus o colonias cercanas para generar valor sostenible verificable?"
+    }
+  ],
+  "social_entrepreneurship_rubric_status": "BORRADOR (en construcción por Coordinación — editable aquí)",
+  "social_entrepreneurship_rubric_2do": [
+    {
+      "id": 1,
+      "key": "problema_claro",
+      "tag": "problema",
+      "question": "¿El problema que el proyecto busca resolver está claramente explicado?",
+      "weight": 5.0
+    },
+    {
+      "id": 2,
+      "key": "usuario_objetivo",
+      "tag": "usuario",
+      "question": "¿El equipo identifica de manera clara al usuario objetivo para quien está pensado el prototipo?",
+      "weight": 5.0
+    },
+    {
+      "id": 3,
+      "key": "problema_relevante",
+      "tag": "impacto",
+      "question": "¿El problema que abordan es relevante y tiene un impacto significativo en el usuario o en un mercado amplio?",
+      "weight": 5.0
+    },
+    {
+      "id": 4,
+      "key": "producto_definido",
+      "tag": "producto",
+      "question": "¿El producto o servicio está claramente definido?",
+      "weight": 5.0
+    },
+    {
+      "id": 5,
+      "key": "impacto_social_ambiental",
+      "tag": "principal",
+      "question": "[BORRADOR SEC. 11] ¿La solución atiende una problemática social o ambiental prioritaria con enfoque novedoso y medible?",
+      "weight": 20.0
+    },
+    {
+      "id": 6,
+      "key": "comunidad_aliados",
+      "tag": "competencia",
+      "question": "[BORRADOR SEC. 11] ¿El equipo conoce iniciativas existentes, comunidad beneficiaria y posibles aliados?",
+      "weight": 5.0
+    },
+    {
+      "id": 7,
+      "key": "prototipo_piloto",
+      "tag": "prototipo",
+      "question": "[BORRADOR SEC. 11] ¿El prototipo o piloto permite visualizar claramente cómo se genera el impacto en la comunidad?",
+      "weight": 15.0
+    },
+    {
+      "id": 8,
+      "key": "validacion_beneficiarios",
+      "tag": "validacion",
+      "question": "[BORRADOR SEC. 11] ¿El equipo ha realizado validación inicial con beneficiarios reales o financiadores?",
+      "weight": 10.0
+    },
+    {
+      "id": 9,
+      "key": "capacidad_operativa",
+      "tag": "tecnica",
+      "question": "[BORRADOR SEC. 11] ¿El equipo demuestra capacidad técnica y operativa para ejecutar el proyecto?",
+      "weight": 10.0
+    },
+    {
+      "id": 10,
+      "key": "sostenibilidad_financiamiento",
+      "tag": "negocio",
+      "question": "[BORRADOR SEC. 11] ¿El modelo de sostenibilidad financiera (ingresos, patrocinios, donativos o aliados) es viable?",
+      "weight": 12.0
+    },
+    {
+      "id": 11,
+      "key": "esfuerzo_videopitch",
+      "tag": "esfuerzo",
+      "question": "[BORRADOR SEC. 11] ¿El videopitch refleja esfuerzo, preparación, ética y compromiso del equipo?",
+      "weight": 8.0
+    }
+  ],
+  "social_entrepreneurship_rubric_4to": [
+    {
+      "id": 1,
+      "key": "problema_claro",
+      "tag": "problema",
+      "question": "¿El problema que el proyecto busca resolver está claramente explicado?",
+      "weight": 5.0
+    },
+    {
+      "id": 2,
+      "key": "usuario_objetivo",
+      "tag": "usuario",
+      "question": "¿El equipo identifica de manera clara al usuario objetivo para quien está pensado el prototipo?",
+      "weight": 5.0
+    },
+    {
+      "id": 3,
+      "key": "problema_relevante",
+      "tag": "impacto",
+      "question": "¿El problema que abordan es relevante y tiene un impacto significativo en el usuario o en un mercado amplio?",
+      "weight": 5.0
+    },
+    {
+      "id": 4,
+      "key": "producto_definido",
+      "tag": "producto",
+      "question": "¿El producto o servicio está claramente definido?",
+      "weight": 5.0
+    },
+    {
+      "id": 5,
+      "key": "impacto_social_ambiental",
+      "tag": "principal",
+      "question": "[BORRADOR SEC. 11] ¿La solución atiende una problemática social o ambiental prioritaria con enfoque novedoso y medible?",
+      "weight": 20.0
+    },
+    {
+      "id": 6,
+      "key": "comunidad_aliados",
+      "tag": "competencia",
+      "question": "[BORRADOR SEC. 11] ¿El equipo conoce iniciativas existentes, comunidad beneficiaria y posibles aliados?",
+      "weight": 5.0
+    },
+    {
+      "id": 7,
+      "key": "prototipo_piloto",
+      "tag": "prototipo",
+      "question": "[BORRADOR SEC. 11] ¿El prototipo o piloto permite visualizar claramente cómo se genera el impacto en la comunidad?",
+      "weight": 15.0
+    },
+    {
+      "id": 8,
+      "key": "validacion_beneficiarios",
+      "tag": "validacion",
+      "question": "[BORRADOR SEC. 11] ¿El equipo ha realizado validación inicial con beneficiarios reales o financiadores?",
+      "weight": 10.0
+    },
+    {
+      "id": 9,
+      "key": "capacidad_operativa",
+      "tag": "tecnica",
+      "question": "[BORRADOR SEC. 11] ¿El equipo demuestra capacidad técnica y operativa para ejecutar el proyecto?",
+      "weight": 10.0
+    },
+    {
+      "id": 10,
+      "key": "sostenibilidad_financiamiento",
+      "tag": "negocio",
+      "question": "[BORRADOR SEC. 11] ¿El modelo de sostenibilidad financiera (ingresos, patrocinios, donativos o aliados) es viable?",
+      "weight": 12.0
+    },
+    {
+      "id": 11,
+      "key": "esfuerzo_videopitch",
+      "tag": "esfuerzo",
+      "question": "[BORRADOR SEC. 11] ¿El videopitch refleja esfuerzo, preparación, ética y compromiso del equipo?",
+      "weight": 8.0
+    }
+  ],
+  "calibration_benchmark_notes": "Pendiente recibir 10 videos y puntajes humanos del Comité del UChallenge para ejecutar calibración (objetivo: >=80% coincidencia en ±1 punto por criterio).",
+  "calibration_records": []
+}

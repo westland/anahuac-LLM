@@ -1,0 +1,17 @@
+{
+  "total_units": 282,
+  "by_type": {
+    "product_class": 115,
+    "industry_scian": 110,
+    "regional_state": 33,
+    "thematic_macro": 10,
+    "pulse_synthesis": 10,
+    "calibration_bilingual": 4
+  },
+  "by_lang": {
+    "es": 142,
+    "en": 140
+  },
+  "units_with_pulse_voice": 160,
+  "total_words": 105750
+}

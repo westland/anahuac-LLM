@@ -1,0 +1,130 @@
+﻿table_type,source_table,period_label,item_name,ccif_divs,monthly_var_pct,ytd_var_pct,annual_var_pct,incidence_pts
+subindex_monthly,CA55_2018,Latest_2026,Precios al Consumidor (INPC),ALL,1.05,2.74,5.57,1.047
+subindex_monthly,CA55_2018,Latest_2026,Subyacente,ALL,0.32,2.27,4.05,0.238
+subindex_monthly,CA55_2018,Latest_2026,Mercancías,ALL,0.12,1.71,3.09,0.049
+subindex_monthly,CA55_2018,Latest_2026,"Alimentos, bebidas y tabaco",ALL,0.2,2.21,4.03,0.046
+subindex_monthly,CA55_2018,Latest_2026,Mercancías no alimenticias,ALL,0.02,1.1,1.95,0.003
+subindex_monthly,CA55_2018,Latest_2026,Servicios,ALL,0.55,2.96,5.22,0.189
+subindex_monthly,CA55_2018,Latest_2026,Vivienda,ALL,0.36,2.7,3.96,0.049
+subindex_monthly,CA55_2018,Latest_2026,Educación (colegiaturas),ALL,0.15,1.42,6.36,0.005
+subindex_monthly,CA55_2018,Latest_2026,Otros servicios,ALL,0.79,3.47,6.01,0.135
+subindex_monthly,CA55_2018,Latest_2026,No subyacente,ALL,3.29,4.16,10.36,0.809
+subindex_monthly,CA55_2018,Latest_2026,Agropecuarios,ALL,5.0,8.79,13.72,0.593
+subindex_monthly,CA55_2018,Latest_2026,Frutas y verduras,ALL,8.87,13.5,23.55,0.507
+subindex_monthly,CA55_2018,Latest_2026,Pecuarios,ALL,1.41,4.48,5.36,0.087
+subindex_monthly,CA55_2018,Latest_2026,Energéticos y tarifas autorizadas por el gobierno,ALL,1.69,0.07,7.31,0.215
+subindex_monthly,CA55_2018,Latest_2026,Energéticos,ALL,2.25,-1.07,9.17,0.196
+subindex_monthly,CA55_2018,Latest_2026,Tarifas autorizadas por el gobierno,ALL,0.47,2.68,3.42,0.019
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,Índice general,ALL,1.05,2.74,5.57,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,"1. Alimentos, bebidas y tabaco","01,02",1.85,4.45,7.27,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,"2. Ropa, calzado y accesorios",03,-0.13,1.03,2.47,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,3. Vivienda,04,0.96,-0.08,5.38,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,"4. Muebles, aparatos y accesorios domésticos","05,17",0.11,0.04,-0.65,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,5. Salud y cuidado personal,"06,13",0.26,3.19,4.93,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,6. Transporte,"07,08",0.86,3.43,4.91,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,7. Educación y esparcimiento,"09,10",0.53,1.6,4.27,0.0
+objeto_del_gasto_monthly,CA57_2018,Latest_2026,8. Otros servicios,"11,12",0.53,4.34,6.9,0.0
+city_monthly,CA59_2018,Latest_2026,Nacional,CITY,1.05,2.74,5.57,0.0
+city_monthly,CA59_2018,Latest_2026,"Acapulco, Gro.",CITY,2.8,5.44,5.06,0.0
+city_monthly,CA59_2018,Latest_2026,"Aguascalientes, Ags.",CITY,1.27,3.29,5.7,0.0
+city_monthly,CA59_2018,Latest_2026,Área Metropolitana de la Cd. de México,CITY,0.97,3.3,5.4,0.0
+city_monthly,CA59_2018,Latest_2026,"Campeche, Camp.",CITY,0.65,1.9,5.17,0.0
+city_monthly,CA59_2018,Latest_2026,"Cd. Acuña, Coah.",CITY,0.58,0.45,4.95,0.0
+city_monthly,CA59_2018,Latest_2026,"Cd. Jiménez, Chih.",CITY,0.81,1.47,4.88,0.0
+city_monthly,CA59_2018,Latest_2026,"Cd. Juárez, Chih",CITY,0.94,1.34,5.08,0.0
+city_monthly,CA59_2018,Latest_2026,"Colima, Col.",CITY,1.29,3.44,6.5,0.0
+city_monthly,CA59_2018,Latest_2026,"Córdoba, Ver.",CITY,0.97,3.35,5.93,0.0
+city_monthly,CA59_2018,Latest_2026,"Cortazar, Gto.",CITY,1.06,2.95,5.49,0.0
+city_monthly,CA59_2018,Latest_2026,"Cuernavaca, Mor.",CITY,0.93,3.62,5.79,0.0
+city_monthly,CA59_2018,Latest_2026,"Culiacán, Sin.",CITY,0.86,-0.39,5.1,0.0
+city_monthly,CA59_2018,Latest_2026,"Chetumal, Q. R.",CITY,0.6,1.4,4.49,0.0
+city_monthly,CA59_2018,Latest_2026,"Chihuahua, Chih.",CITY,0.73,1.07,4.46,0.0
+city_monthly,CA59_2018,Latest_2026,"Durango, Dgo.",CITY,0.96,2.83,5.24,0.0
+city_monthly,CA59_2018,Latest_2026,"Fresnillo, Zac.",CITY,1.78,4.48,7.07,0.0
+city_monthly,CA59_2018,Latest_2026,"Guadalajara, Jal.",CITY,1.34,3.95,5.6,0.0
+city_monthly,CA59_2018,Latest_2026,"Hermosillo, Son.",CITY,1.07,-1.44,4.8,0.0
+city_monthly,CA59_2018,Latest_2026,"Huatabampo, Son",CITY,0.92,0.03,5.93,0.0
+city_monthly,CA59_2018,Latest_2026,"Iguala, Gro",CITY,0.72,3.55,5.34,0.0
+city_monthly,CA59_2018,Latest_2026,"Jacona, Mich.",CITY,0.92,2.62,5.67,0.0
+city_monthly,CA59_2018,Latest_2026,"La Paz, B. C. S.",CITY,0.68,-0.45,3.78,0.0
+city_monthly,CA59_2018,Latest_2026,"León, Gto.",CITY,1.06,2.99,4.74,0.0
+city_monthly,CA59_2018,Latest_2026,"Matamoros, Tamps.",CITY,0.72,1.43,5.5,0.0
+city_monthly,CA59_2018,Latest_2026,"Mérida, Yuc.",CITY,0.58,2.28,5.89,0.0
+city_monthly,CA59_2018,Latest_2026,"Mexicali, B. C.",CITY,0.77,-2.17,4.37,0.0
+city_monthly,CA59_2018,Latest_2026,"Monclova, Coah.",CITY,1.04,1.74,4.97,0.0
+city_monthly,CA59_2018,Latest_2026,"Monterrey, N. L.",CITY,0.81,1.97,5.39,0.0
+city_monthly,CA59_2018,Latest_2026,"Morelia, Mich",CITY,1.68,3.83,6.3,0.0
+city_monthly,CA59_2018,Latest_2026,"Oaxaca, Oax.",CITY,1.42,4.6,7.01,0.0
+city_monthly,CA59_2018,Latest_2026,"Puebla, Pue.",CITY,1.06,3.9,6.52,0.0
+city_monthly,CA59_2018,Latest_2026,"Querétaro, Qro.",CITY,0.7,2.97,5.22,0.0
+city_monthly,CA59_2018,Latest_2026,"San Andrés Tuxtla, Ver.",CITY,1.43,3.31,6.15,0.0
+city_monthly,CA59_2018,Latest_2026,"San Luis Potosí, S. L. P.",CITY,1.01,3.33,5.62,0.0
+city_monthly,CA59_2018,Latest_2026,"Tampico, Tamps.",CITY,1.15,1.91,5.45,0.0
+city_monthly,CA59_2018,Latest_2026,"Tapachula, Chis.",CITY,1.02,2.53,7.38,0.0
+city_monthly,CA59_2018,Latest_2026,"Tehuantepec, Oax.",CITY,1.43,2.82,6.66,0.0
+city_monthly,CA59_2018,Latest_2026,"Tepatitlán, Jal.",CITY,1.41,3.71,6.72,0.0
+city_monthly,CA59_2018,Latest_2026,"Tepic, Nay.",CITY,1.34,3.13,5.73,0.0
+city_monthly,CA59_2018,Latest_2026,"Tijuana, B. C.",CITY,1.23,4.25,6.46,0.0
+city_monthly,CA59_2018,Latest_2026,"Tlaxcala, Tlax.",CITY,1.26,3.34,6.64,0.0
+city_monthly,CA59_2018,Latest_2026,"Toluca, Edo. de Méx.",CITY,1.07,3.18,5.05,0.0
+city_monthly,CA59_2018,Latest_2026,"Torreón, Coah.",CITY,1.1,2.41,5.48,0.0
+city_monthly,CA59_2018,Latest_2026,"Tulancingo, Hgo.",CITY,1.07,3.21,5.04,0.0
+city_monthly,CA59_2018,Latest_2026,"Veracruz, Ver.",CITY,1.44,2.12,5.78,0.0
+city_monthly,CA59_2018,Latest_2026,"Villahermosa, Tab.",CITY,1.06,1.01,4.65,0.0
+city_monthly,CA59_2018,Latest_2026,"Atlacomulco, Méx.",CITY,1.32,4.07,5.8,0.0
+city_monthly,CA59_2018,Latest_2026,"Cancún, Q. Roo.",CITY,0.5,2.86,5.7,0.0
+city_monthly,CA59_2018,Latest_2026,"Coatzacoalcos, Ver.",CITY,1.35,2.35,6.09,0.0
+city_monthly,CA59_2018,Latest_2026,"Esperanza, Son.",CITY,1.03,-1.12,4.69,0.0
+city_monthly,CA59_2018,Latest_2026,"Izúcar de Matamoros, Pue.",CITY,1.36,3.85,6.33,0.0
+city_monthly,CA59_2018,Latest_2026,"Pachuca, Hgo.",CITY,0.88,3.99,6.44,0.0
+city_monthly,CA59_2018,Latest_2026,"Saltillo, Coah.",CITY,0.56,2.86,4.45,0.0
+city_monthly,CA59_2018,Latest_2026,"Tuxtla Gutiérrez, Chis.",CITY,1.7,3.6,5.53,0.0
+city_monthly,CA59_2018,Latest_2026,"Zacatecas, Zac.",CITY,1.16,2.81,5.08,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,Mercancías,"01,03,05,13",0.12,1.71,3.09,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,249 Plantas y flores,"01,03,05,13",2.54,6.19,9.77,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,104 Ron,"01,03,05,13",1.56,11.47,14.91,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,158 Toallas,"01,03,05,13",1.52,0.14,0.69,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,090 Mayonesa y mostaza,"01,03,05,13",1.52,1.7,3.54,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,197 Medicamentos para alergias,"01,03,05,13",1.5,6.92,4.82,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,001 Arroz,"01,03,05,13",1.47,6.6,8.33,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,"085 Gelatina, miel y mermeladas","01,03,05,13",1.44,3.54,6.83,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,161 Estufas,"01,03,05,13",1.42,-0.02,0.63,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,096 Chocolate líquido y para preparar bebida,"01,03,05,13",1.37,9.5,11.75,0.0
+top_generic_mercancias,CA63_2018,Latest_2026,067 Chiles envasados,"01,03,05,13",1.29,5.1,8.3,0.0
+top_generic_servicios,CA65_2018,Latest_2026,Servicios,"07,09,11",0.55,2.96,5.22,0.0
+top_generic_servicios,CA65_2018,Latest_2026,232 Transporte aéreo,"07,09,11",10.2,-10.91,10.72,0.0
+top_generic_servicios,CA65_2018,Latest_2026,261 Servicios turísticos en paquete,"07,09,11",5.77,3.26,8.7,0.0
+top_generic_servicios,CA65_2018,Latest_2026,253 Cine,"07,09,11",3.96,7.0,8.4,0.0
+top_generic_servicios,CA65_2018,Latest_2026,227 Autobús foráneo,"07,09,11",1.58,4.27,8.14,0.0
+top_generic_servicios,CA65_2018,Latest_2026,277 Hoteles,"07,09,11",1.17,5.69,7.37,0.0
+top_generic_servicios,CA65_2018,Latest_2026,278 Corte de cabello,"07,09,11",1.14,7.77,10.66,0.0
+top_generic_servicios,CA65_2018,Latest_2026,206 Análisis clínicos,"07,09,11",0.94,3.07,3.62,0.0
+top_generic_servicios,CA65_2018,Latest_2026,"235 Paquetes de internet, telefonía y televisión de paga","07,09,11",0.93,-5.1,-5.29,0.0
+top_generic_servicios,CA65_2018,Latest_2026,298 Servicios funerarios,"07,09,11",0.87,2.65,4.08,0.0
+top_generic_servicios,CA65_2018,Latest_2026,251 Servicios para mascotas,"07,09,11",0.78,3.36,7.07,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,Frutas y verduras,01,8.87,13.5,23.55,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,071 Jitomate,01,33.34,13.8,79.46,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,062 Cebolla,01,25.08,-22.84,37.95,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,061 Calabacita,01,22.76,22.94,42.83,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,082 Zanahoria,01,20.33,1.68,37.98,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,052 Naranja,01,18.57,110.91,45.56,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,046 Aguacate,01,17.01,72.64,27.67,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,063 Chayote,01,12.46,223.8,83.35,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,058 Plátanos,01,9.06,35.53,16.94,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,057 Piña,01,8.89,-1.36,8.33,0.0
+top_generic_frutas_verduras,CA67_2018,Latest_2026,072 Lechuga y col,01,8.05,44.85,31.19,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,Pecuarios,01,1.41,4.48,5.36,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,017 Carne de cerdo,01,4.77,5.48,6.99,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,032 Huevo,01,3.67,1.14,14.38,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,025 Vísceras de res,01,1.98,1.95,1.95,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,022 Pollo,01,0.57,10.77,4.18,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,018 Carne de res,01,0.57,1.85,3.61,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,028 Otros mariscos,01,0.0,6.77,6.4,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,030 Pescado,01,-0.19,2.36,1.24,0.0
+top_generic_pecuarios,CA69_2018,Latest_2026,027 Camarón,01,-0.29,2.47,-0.65,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,Energéticos,"04,07",2.25,-1.07,9.17,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,144 Gas doméstico LP,"04,07",6.7,12.34,25.61,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,143 Electricidad,"04,07",2.1,-29.63,5.35,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,145 Gas doméstico natural,"04,07",1.8,-7.72,-3.17,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,219 Gasolina de bajo octanaje,"04,07",1.14,6.46,6.89,0.0
+top_generic_energeticos,CA71_2018,Latest_2026,218 Gasolina de alto octanaje,"04,07",0.7,3.54,3.4,0.0

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plataforma educativa oficial de la Ruta de Emprendimiento (2.º y 4.º semestre, UChallenge XVIII) de la Universidad Anáhuac Mayab con seis agentes académicos de IA para ideación, coaching y evaluación de proyectos estudiantiles." />
+  <meta name="author" content="Prof. J. Christopher Westland — Universidad Anáhuac Mayab" />
+  <title>Universidad Anáhuac Mayab · Seis Agentes de IA (Ruta de Emprendimiento 202710)</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico?v=20261120" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32x32.png?v=20261120" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16x16.png?v=20261120" />
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=20261120" />
+  <link rel="stylesheet" href="/static/style.css?v=20261120b" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="/static/anahuac_mayab_highres.png" alt="Universidad Anáhuac Mayab" class="brand-logo" />
+        <div>
+          <h1>Universidad Anáhuac Mayab · Seis Agentes de IA</h1>
+          <p class="subtitle">Ruta de Emprendimiento · 2.º y 4.º Semestre · Ciclo 202710 · DeepInfra API + INEGI SQLite
+          </p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a href="https://anahuac-innovation.com/" target="_blank" rel="noopener" class="nav-pill">🚀
+          anahuac-innovation.com</a>
+        <a href="https://anahuac-brainstorm.com/" target="_blank" rel="noopener" class="nav-pill">🌐
+          anahuac-brainstorm.com</a>
+        <button class="nav-btn" onclick="openAdminModal()">📂 Archivo Docente y Purga</button>
+        <button class="nav-btn" onclick="openSec11Modal()">⚙️ Config. Sec. 11</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="status-strip">
+    <div class="status-inner">
+      <span class="pill" id="badge-titan">⚡ Chicago Dual-Titan: verificando…</span>
+      <span class="pill" id="badge-inegi">📊 INEGI + Citation-RAG: verificando…</span>
+      <span class="pill" id="badge-storage">🗄️ Archivo Privado Hetzner: verificando…</span>
+      <span class="pill pill-privacy">🔒 Privacidad: solo nombre del equipo e integrantes (sin teléfonos, correos ni
+        matrículas)</span>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="intro-card">
+      <div class="intro-row">
+        <div>
+          <h2>Selecciona tu Agente en los Seis Menús Desplegables</h2>
+          <p>
+            Cada agente cuenta con su propio <strong>avatar interactivo Tavus en español</strong> conectado al
+            <strong>servidor Dual-Titan de Chicago (<code>consumer-llm</code> y <code>gim-llm</code>, con respaldo automático DeepInfra)</strong>, instrucciones pedagógicas y rúbricas oficiales del UChallenge XVIII.
+            <strong>Camila (2.º)</strong> y <strong>Valeria (4.º)</strong> consultan en vivo <strong><code>consumer-llm</code> + 9 bases INEGI + <code>pulse-mexico.com</code></strong>,
+            mientras <strong>Diego, Mateo, León y Alex</strong> operan con <strong><code>gim-llm</code> + Citation-RAG de <em>Gestión Global de la Innovación (3.ª ed.)</em></strong>. Los cuatro agentes
+            conversacionales
+            generan <strong>Minuta oficial en PDF</strong> (Parte A para el equipo + Parte B para el profesor).
+            <strong>León (2.º)</strong> y <strong>Alex (4.º)</strong> evalúan videopitch de Fase 2 (MP4, ZIP, YouTube,
+            Google Drive u OneDrive)
+            y además ofrecen sesión en vivo para el Comité o ensayo.
+          </p>
+        </div>
+        <div class="quick-jump-grid" id="quick-jump-bar"></div>
+      </div>
+    </section>
+
+    <!-- LOS 6 MENÚS DESPLEGABLES INDEPENDIENTES -->
+    <section id="six-agents-accordions" class="accordions-stack">
+      <div class="loading-box">Cargando los seis agentes de IA…</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <strong>© J. Christopher Westland, todos los derechos reservados</strong>
+      <span>· Universidad Anáhuac Mayab · Dirección de Emprendimiento · Ciclo 202710 ·
+        <code>anahuac-agentes.com</code></span>
+    </div>
+  </footer>
+
+  <!-- MODAL: ARCHIVO PRIVADO DOCENTE Y PURGA CON CONFIRMACIÓN EXPLÍCITA -->
+  <div id="admin-modal" class="modal hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3>📂 Archivo Privado Docente / Coordinación y Control de Retención (Hetzner)</h3>
+        <button class="close-btn" onclick="closeAdminModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="pin-bar">
+          <label>PIN de Coordinación:</label>
+          <input type="password" id="admin-pin-input" placeholder="Ingresa PIN docente" />
+          <select id="admin-filter-agent">
+            <option value="">Todos los agentes</option>
+            <option value="camila">Camila (2.º Ideación)</option>
+            <option value="valeria">Valeria (4.º Ideación)</option>
+            <option value="diego">Diego (2.º Coaching)</option>
+            <option value="mateo">Mateo (4.º Coaching)</option>
+          </select>
+          <select id="admin-filter-sem">
+            <option value="">Todos los semáforos</option>
+            <option value="Rojo">🔴 Solo Rojo (revisar primero)</option>
+            <option value="Amarillo">🟡 Amarillo</option>
+            <option value="Verde">🟢 Verde</option>
+          </select>
+          <button class="btn-primary" onclick="loadAdminArchive()">Consultar Archivo</button>
+        </div>
+
+        <div id="admin-archive-content" class="admin-section">
+          <p class="muted">Ingresa el PIN de coordinación para revisar sesiones, transcripciones y minutas PDF
+            almacenadas a largo plazo en Hetzner.</p>
+        </div>
+
+        <hr />
+        <div class="purge-box">
+          <h4>🗑️ Purga Controlada de Fin de Semestre (Mayo 2027 — Siempre pregunta antes de borrar)</h4>
+          <p class="muted">
+            Por política institucional, <strong>ningún registro se borra automáticamente</strong>. Paso 1: revisa el
+            conteo exacto de registros almacenados.
+            Paso 2: solo si deseas purgar, marca la casilla de confirmación explícita y escribe la frase de seguridad.
+          </p>
+          <div class="purge-controls">
+            <button class="btn-secondary" onclick="previewPurge()">1. Revisar Conteo Antes de Purgar</button>
+            <div id="purge-preview-box" class="hidden"></div>
+            <div id="purge-confirm-form" class="hidden">
+              <div class="form-row">
+                <label>Alcance a purgar:</label>
+                <select id="purge-scope">
+                  <option value="sessions_and_minutas">Solo sesiones, conversaciones y minutas PDF</option>
+                  <option value="video_evaluations">Solo evaluaciones de videopitch Fase 2</option>
+                  <option value="all">Todo (sesiones, minutas PDF y evaluaciones Fase 2)</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label>Motivo / Nota de auditoría:</label>
+                <input type="text" id="purge-note" placeholder="Ej. Cierre definitivo ciclo 202710 (mayo 2027)" />
+              </div>
+              <div class="form-row">
+                <label class="checkbox-lbl">
+                  <input type="checkbox" id="purge-ask-checkbox" />
+                  Confirmo explícitamente que deseo eliminar permanentemente los registros seleccionados de la base
+                  privada en Hetzner.
+                </label>
+              </div>
+              <div class="form-row">
+                <label>Escribe exactamente <code>CONFIRMAR-PURGA-202710</code>:</label>
+                <input type="text" id="purge-phrase-input" placeholder="CONFIRMAR-PURGA-202710" />
+                <button class="btn-danger" onclick="executePurge()">2. Confirmar y Ejecutar Purga</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">© J. Christopher Westland, todos los derechos reservados</div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIGURACIÓN SECCIÓN 11 (CATÁLOGO HMW, RÚBRICA SOCIAL, CALIBRACIÓN 10 VIDEOS) -->
+  <div id="sec11-modal" class="modal hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3>⚙️ Configuración Dinámica — Pendientes de Coordinación (Sección 11)</h3>
+        <button class="close-btn" onclick="closeSec11Modal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted">
+          Actualiza en vivo sin tocar código: (1) Catálogo de retos «¿Cómo podríamos…?» para Camila,
+          (2) Rúbrica oficial de Emprendimiento Social (Fase 2), y (3) Prueba de Calibración de 10 videos para León y
+          Alex (objetivo ≥ 80 % en ±1 punto).
+        </p>
+        <div class="pin-bar">
+          <label>PIN de Coordinación:</label>
+          <input type="password" id="sec11-pin-input" placeholder="PIN para guardar cambios" />
+          <button class="btn-primary" onclick="saveSection11Config()">💾 Guardar Configuración Sec. 11</button>
+        </div>
+        <label class="field-lbl">JSON editable de Sección 11 (Catálogo HMW + Rúbrica Emprendimiento Social 2.º y
+          4.º):</label>
+        <textarea id="sec11-json-editor" rows="12" class="code-area"></textarea>
+
+        <hr />
+        <h4>🎯 Verificador de Calibración (Sección 8.5 — Jurado Humano vs. León/Alex)</h4>
+        <p class="muted">Pega un arreglo JSON con puntajes humanos vs. IA por criterio para validar si cumple el ≥ 80 %
+          de coincidencia dentro de ±1 punto:</p>
+        <textarea id="calibration-json-input" rows="5"
+          class="code-area">[{"team":"Demo 1","human_scores":{"1":4,"2":4,"5":3,"7":4},"ai_scores":{"1":4,"2":3,"5":4,"7":4}}]</textarea>
+        <button class="btn-secondary" style="margin-top:8px" onclick="runCalibrationCheck()">Ejecutar Verificación de
+          Calibración</button>
+        <div id="calibration-output" class="calib-result"></div>
+      </div>
+      <div class="modal-footer">© J. Christopher Westland, todos los derechos reservados</div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20261211"></script>
+</body>
+
+</html>

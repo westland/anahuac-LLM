@@ -1,0 +1,59 @@
+{
+  "raw_market_examples": 1690,
+  "after_programmatic_filter": 1597,
+  "programmatic_dropped": {
+    "too_short": 43,
+    "near_dup": 46,
+    "meta_leakage": 2,
+    "exact_dup": 2
+  },
+  "curated_inegi_pulse_examples": 1362,
+  "curated_gim_ch0_6_examples": 889,
+  "fused_gim_x_inegi_bridges": 37,
+  "after_llm_judge": 2288,
+  "train_examples": 2152,
+  "val_examples": 136,
+  "multiturn_dialogues": 289,
+  "approx_total_tokens": 889477,
+  "by_language": {
+    "es": 1160,
+    "en": 1106,
+    "bilingual": 22
+  },
+  "by_unit_type": {
+    "product_class": 521,
+    "industry_scian": 572,
+    "regional_state": 162,
+    "thematic_macro": 49,
+    "pulse_synthesis": 36,
+    "calibration_bilingual": 22,
+    "gim_ideation_ch01": 248,
+    "gim_ideation_ch00": 13,
+    "gim_ideation_ch02": 139,
+    "gim_ideation_ch03": 128,
+    "gim_ideation_ch04": 104,
+    "gim_ideation_ch05": 131,
+    "gim_ideation_ch06": 102,
+    "gim_ideation_synthesis": 24,
+    "gim_x_inegi_bridge": 37
+  },
+  "by_category": {
+    "consumer_voice_opportunity": 227,
+    "cross_source_strategy": 369,
+    "regional_analysis": 253,
+    "market_sizing_demand": 261,
+    "industry_supply_benchmark": 230,
+    "calibration_bilingual": 22,
+    "gim_conceptual": 195,
+    "gim_applied_coaching": 205,
+    "gim_quantitative_reasoning": 158,
+    "gim_workout_dialogue": 100,
+    "gim_case_analysis": 185,
+    "gim_cross_chapter_synthesis": 24,
+    "gim_bilingual_bridge": 22,
+    "gim_x_inegi_ideation": 37
+  },
+  "examples_with_pulse_voice": 856,
+  "mean_judge_fidelity": 4.828,
+  "mean_judge_avg": 4.877
+}

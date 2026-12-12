@@ -1,0 +1,67 @@
+{
+  "raw_examples": 2383,
+  "after_programmatic_filter": 2370,
+  "programmatic_dropped": {
+    "meta_leakage": 8,
+    "too_short": 4,
+    "near_dup": 1
+  },
+  "after_llm_judge": 1984,
+  "train_examples": 1871,
+  "val_examples": 113,
+  "multiturn_dialogues": 173,
+  "approx_total_tokens": 886675,
+  "by_language": {
+    "es": 1049,
+    "en": 887,
+    "bilingual": 48
+  },
+  "by_category": {
+    "conceptual": 448,
+    "case_analysis": 404,
+    "applied_coaching": 447,
+    "quantitative_reasoning": 345,
+    "workout_dialogue": 217,
+    "cross_chapter_synthesis": 60,
+    "bilingual_bridge": 48,
+    "calibration_honesty": 15
+  },
+  "chapters_covered_en": {
+    "-2": 38,
+    "0": 5,
+    "1": 121,
+    "2": 60,
+    "3": 56,
+    "4": 46,
+    "5": 59,
+    "6": 37,
+    "7": 96,
+    "8": 68,
+    "9": 47,
+    "10": 57,
+    "11": 58,
+    "12": 40,
+    "13": 52,
+    "14": 47
+  },
+  "chapters_covered_es": {
+    "-2": 37,
+    "0": 8,
+    "1": 124,
+    "2": 75,
+    "3": 68,
+    "4": 54,
+    "5": 69,
+    "6": 61,
+    "7": 102,
+    "8": 73,
+    "9": 67,
+    "10": 73,
+    "11": 54,
+    "12": 60,
+    "13": 66,
+    "14": 58
+  },
+  "mean_judge_fidelity": 4.777,
+  "mean_judge_avg": 4.878
+}

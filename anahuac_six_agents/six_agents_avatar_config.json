@@ -1,0 +1,68 @@
+{
+  "camila": {
+    "key": "camila",
+    "name": "Camila",
+    "semester": 2,
+    "persona_id": "p66455923e54",
+    "replica_id": "r1ce7f5b22d4",
+    "replica_stock_name": "Maya",
+    "voice_id": "",
+    "video_url": "https://cdn.replica.tavus.io/61327/6ea149a0.mp4",
+    "image_url": "https://cdn.replica.tavus.io/61327/thumbnail.jpg"
+  },
+  "valeria": {
+    "key": "valeria",
+    "name": "Valeria",
+    "semester": 4,
+    "persona_id": "pe8f5d8b6a41",
+    "replica_id": "rf4e9d9790f0",
+    "replica_stock_name": "Anna - Professional",
+    "voice_id": "",
+    "video_url": "https://cdn.replica.tavus.io/39895/8c44fce6.mp4",
+    "image_url": "https://cdn.replica.tavus.io/39895/thumbnail.jpg"
+  },
+  "diego": {
+    "key": "diego",
+    "name": "Diego",
+    "semester": 2,
+    "persona_id": "pef09aad7c61",
+    "replica_id": "r3f4182ef554",
+    "replica_stock_name": "Lucas - Studio",
+    "voice_id": "",
+    "video_url": "https://cdn.replica.tavus.io/60104/e2fbf18d.mp4",
+    "image_url": "https://cdn.replica.tavus.io/60104/thumbnail.jpg"
+  },
+  "mateo": {
+    "key": "mateo",
+    "name": "Mateo",
+    "semester": 4,
+    "persona_id": "pfb02ba2e086",
+    "replica_id": "rbb3d627a705",
+    "replica_stock_name": "Mateo",
+    "voice_id": "v5afffb3826f5",
+    "video_url": "https://cdn.replica.tavus.io/61338/198f094f.mp4",
+    "image_url": "https://cdn.replica.tavus.io/61338/thumbnail.jpg"
+  },
+  "leon": {
+    "key": "leon",
+    "name": "León",
+    "semester": 2,
+    "persona_id": "p30c9cdf51e8",
+    "replica_id": "rc39f215e8cb",
+    "replica_stock_name": "Daniel - Library",
+    "voice_id": "",
+    "video_url": "https://cdn.replica.tavus.io/61266/0a78a7e5.mp4",
+    "image_url": "https://cdn.replica.tavus.io/61266/thumbnail.jpg"
+  },
+  "alex": {
+    "key": "alex",
+    "name": "Alex",
+    "semester": 4,
+    "persona_id": "pf55e61da1af",
+    "replica_id": "r8fbdfb197a8",
+    "replica_stock_name": "Audrey",
+    "voice_id": "",
+    "video_url": "https://cdn.replica.tavus.io/73739/bc9b2ca4-56ed-428c-b447-4ed7186a9297.mp4",
+    "image_url": "https://cdn.replica.tavus.io/73739/thumbnail.jpg"
+  }
+}

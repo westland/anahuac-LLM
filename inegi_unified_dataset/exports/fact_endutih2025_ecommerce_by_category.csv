@@ -1,0 +1,1321 @@
+﻿state_code,state_name,dimension,item_code,item_name,ccif_div,ccif_class,scian_4,weighted_users,pct_of_internet_users,pct_of_online_buyers,pct_of_total_pop
+00,Nacional,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,39145280.0,37.32,100.0,32.11
+00,Nacional,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,6525575.0,6.22,16.67,5.35
+00,Nacional,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,5808857.0,5.54,14.84,4.77
+00,Nacional,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,3019851.0,2.88,7.71,2.48
+00,Nacional,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,11802142.0,11.25,30.15,9.68
+00,Nacional,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,6831648.0,6.51,17.45,5.6
+00,Nacional,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,14658781.0,13.97,37.45,12.02
+00,Nacional,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,9726360.0,9.27,24.85,7.98
+00,Nacional,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,7512223.0,7.16,19.19,6.16
+00,Nacional,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,7207370.0,6.87,18.41,5.91
+00,Nacional,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,8282654.0,7.9,21.16,6.79
+00,Nacional,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,18147878.0,17.3,46.36,14.89
+00,Nacional,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,29111747.0,27.75,74.37,23.88
+00,Nacional,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,19816488.0,18.89,50.62,16.26
+00,Nacional,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,7816538.0,7.45,19.97,6.41
+00,Nacional,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,2088823.0,1.99,5.34,1.71
+00,Nacional,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,3607354.0,3.44,9.22,2.96
+00,Nacional,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,9276457.0,8.84,23.7,7.61
+00,Nacional,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,1458554.0,1.39,3.73,1.2
+00,Nacional,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,14946515.0,14.25,38.18,12.26
+00,Nacional,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,267709.0,0.26,0.68,0.22
+00,Nacional,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,22594058.0,34.36,0.0,18.53
+00,Nacional,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,13336124.0,20.28,0.0,10.94
+00,Nacional,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,3384953.0,5.15,0.0,2.78
+00,Nacional,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,3652684.0,5.55,0.0,3.0
+00,Nacional,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,5406158.0,8.22,0.0,4.43
+00,Nacional,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,1972428.0,3.0,0.0,1.62
+00,Nacional,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,12037100.0,18.3,0.0,9.87
+00,Nacional,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,8386957.0,12.75,0.0,6.88
+00,Nacional,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,4557711.0,6.93,0.0,3.74
+00,Nacional,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,1235039.0,1.88,0.0,1.01
+00,Nacional,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,28680683.0,27.34,73.27,23.53
+00,Nacional,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,12394348.0,11.81,31.66,10.17
+00,Nacional,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,21940482.0,20.91,56.05,18.0
+00,Nacional,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,8583457.0,8.18,21.93,7.04
+00,Nacional,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,36148452.0,34.46,92.34,29.65
+00,Nacional,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,10860797.0,10.35,27.74,8.91
+00,Nacional,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,7151088.0,6.82,18.27,5.87
+00,Nacional,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,6219419.0,5.93,15.89,5.1
+00,Nacional,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,15220.0,0.01,0.04,0.01
+01,Aguascalientes,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,527367.0,41.48,100.0,37.8
+01,Aguascalientes,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,93401.0,7.35,17.71,6.69
+01,Aguascalientes,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,88806.0,6.98,16.84,6.36
+01,Aguascalientes,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,55815.0,4.39,10.58,4.0
+01,Aguascalientes,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,183857.0,14.46,34.86,13.18
+01,Aguascalientes,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,107247.0,8.44,20.34,7.69
+01,Aguascalientes,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,182793.0,14.38,34.66,13.1
+01,Aguascalientes,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,136045.0,10.7,25.8,9.75
+01,Aguascalientes,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,106902.0,8.41,20.27,7.66
+01,Aguascalientes,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,112945.0,8.88,21.42,8.09
+01,Aguascalientes,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,138184.0,10.87,26.2,9.9
+01,Aguascalientes,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,244221.0,19.21,46.31,17.5
+01,Aguascalientes,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,395620.0,31.12,75.02,28.35
+01,Aguascalientes,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,274895.0,21.62,52.13,19.7
+01,Aguascalientes,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,98407.0,7.74,18.66,7.05
+01,Aguascalientes,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,31248.0,2.46,5.93,2.24
+01,Aguascalientes,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,61010.0,4.8,11.57,4.37
+01,Aguascalientes,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,107073.0,8.42,20.3,7.67
+01,Aguascalientes,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,26154.0,2.06,4.96,1.87
+01,Aguascalientes,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,238018.0,18.72,45.13,17.06
+01,Aguascalientes,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,1654.0,0.13,0.31,0.12
+01,Aguascalientes,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,237801.0,31.96,0.0,17.04
+01,Aguascalientes,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,231034.0,31.05,0.0,16.56
+01,Aguascalientes,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,31975.0,4.3,0.0,2.29
+01,Aguascalientes,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,22099.0,2.97,0.0,1.58
+01,Aguascalientes,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,42107.0,5.66,0.0,3.02
+01,Aguascalientes,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,6556.0,0.88,0.0,0.47
+01,Aguascalientes,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,104753.0,14.08,0.0,7.51
+01,Aguascalientes,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,85617.0,11.51,0.0,6.14
+01,Aguascalientes,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,68856.0,9.25,0.0,4.93
+01,Aguascalientes,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,15021.0,2.02,0.0,1.08
+01,Aguascalientes,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,365372.0,28.74,69.28,26.19
+01,Aguascalientes,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,161308.0,12.69,30.59,11.56
+01,Aguascalientes,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,305364.0,24.02,57.9,21.88
+01,Aguascalientes,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,123290.0,9.7,23.38,8.84
+01,Aguascalientes,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,486285.0,38.25,92.21,34.85
+01,Aguascalientes,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,181190.0,14.25,34.36,12.99
+01,Aguascalientes,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,106082.0,8.34,20.12,7.6
+01,Aguascalientes,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,92020.0,7.24,17.45,6.59
+01,Aguascalientes,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+02,Baja California,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1356620.0,40.98,100.0,38.17
+02,Baja California,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,188439.0,5.69,13.89,5.3
+02,Baja California,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,162519.0,4.91,11.98,4.57
+02,Baja California,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,114947.0,3.47,8.47,3.23
+02,Baja California,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,420034.0,12.69,30.96,11.82
+02,Baja California,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,237612.0,7.18,17.52,6.69
+02,Baja California,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,517792.0,15.64,38.17,14.57
+02,Baja California,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,305363.0,9.22,22.51,8.59
+02,Baja California,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,326830.0,9.87,24.09,9.2
+02,Baja California,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,269764.0,8.15,19.89,7.59
+02,Baja California,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,228785.0,6.91,16.86,6.44
+02,Baja California,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,561820.0,16.97,41.41,15.81
+02,Baja California,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,934897.0,28.24,68.91,26.31
+02,Baja California,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,714145.0,21.57,52.64,20.09
+02,Baja California,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,305975.0,9.24,22.55,8.61
+02,Baja California,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,66816.0,2.02,4.93,1.88
+02,Baja California,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,201925.0,6.1,14.88,5.68
+02,Baja California,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,264852.0,8.0,19.52,7.45
+02,Baja California,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,37873.0,1.14,2.79,1.07
+02,Baja California,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,574767.0,17.36,42.37,16.17
+02,Baja California,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,4639.0,0.14,0.34,0.13
+02,Baja California,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,775237.0,39.67,0.0,21.81
+02,Baja California,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,443826.0,22.71,0.0,12.49
+02,Baja California,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,50003.0,2.56,0.0,1.41
+02,Baja California,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,115324.0,5.9,0.0,3.24
+02,Baja California,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,148555.0,7.6,0.0,4.18
+02,Baja California,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,23636.0,1.21,0.0,0.67
+02,Baja California,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,224070.0,11.47,0.0,6.3
+02,Baja California,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,273657.0,14.0,0.0,7.7
+02,Baja California,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,211154.0,10.81,0.0,5.94
+02,Baja California,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,18556.0,0.95,0.0,0.52
+02,Baja California,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1154998.0,34.89,85.14,32.5
+02,Baja California,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,397332.0,12.0,29.29,11.18
+02,Baja California,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,656795.0,19.84,48.41,18.48
+02,Baja California,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,167036.0,5.05,12.31,4.7
+02,Baja California,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1191590.0,35.99,87.84,33.53
+02,Baja California,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,478514.0,14.45,35.27,13.46
+02,Baja California,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,228053.0,6.89,16.81,6.42
+02,Baja California,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,187592.0,5.67,13.83,5.28
+02,Baja California,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+03,Baja California Sur,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,325183.0,43.35,100.0,39.48
+03,Baja California Sur,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,49615.0,6.61,15.26,6.02
+03,Baja California Sur,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,41078.0,5.48,12.63,4.99
+03,Baja California Sur,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,24813.0,3.31,7.63,3.01
+03,Baja California Sur,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,103239.0,13.76,31.75,12.53
+03,Baja California Sur,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,44640.0,5.95,13.73,5.42
+03,Baja California Sur,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,108972.0,14.53,33.51,13.23
+03,Baja California Sur,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,50053.0,6.67,15.39,6.08
+03,Baja California Sur,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,71942.0,9.59,22.12,8.73
+03,Baja California Sur,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,63901.0,8.52,19.65,7.76
+03,Baja California Sur,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,58368.0,7.78,17.95,7.09
+03,Baja California Sur,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,153184.0,20.42,47.11,18.6
+03,Baja California Sur,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,242792.0,32.37,74.66,29.47
+03,Baja California Sur,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,162020.0,21.6,49.82,19.67
+03,Baja California Sur,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,79628.0,10.62,24.49,9.67
+03,Baja California Sur,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,17337.0,2.31,5.33,2.1
+03,Baja California Sur,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,36445.0,4.86,11.21,4.42
+03,Baja California Sur,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,58219.0,7.76,17.9,7.07
+03,Baja California Sur,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,8291.0,1.11,2.55,1.01
+03,Baja California Sur,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,113816.0,15.17,35.0,13.82
+03,Baja California Sur,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,1158.0,0.15,0.36,0.14
+03,Baja California Sur,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,196315.0,46.2,0.0,23.83
+03,Baja California Sur,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,73717.0,17.35,0.0,8.95
+03,Baja California Sur,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,11819.0,2.78,0.0,1.43
+03,Baja California Sur,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,13063.0,3.07,0.0,1.59
+03,Baja California Sur,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,21531.0,5.07,0.0,2.61
+03,Baja California Sur,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,5549.0,1.31,0.0,0.67
+03,Baja California Sur,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,62461.0,14.7,0.0,7.58
+03,Baja California Sur,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,60636.0,14.27,0.0,7.36
+03,Baja California Sur,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,39551.0,9.31,0.0,4.8
+03,Baja California Sur,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,4762.0,1.12,0.0,0.58
+03,Baja California Sur,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,265489.0,35.39,81.64,32.23
+03,Baja California Sur,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,128353.0,17.11,39.47,15.58
+03,Baja California Sur,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,174174.0,23.22,53.56,21.14
+03,Baja California Sur,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,76510.0,10.2,23.53,9.29
+03,Baja California Sur,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,310641.0,41.41,95.53,37.71
+03,Baja California Sur,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,53803.0,7.17,16.55,6.53
+03,Baja California Sur,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,45439.0,6.06,13.97,5.52
+03,Baja California Sur,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,38403.0,5.12,11.81,4.66
+03,Baja California Sur,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+04,Campeche,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,218665.0,30.71,100.0,25.68
+04,Campeche,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,27654.0,3.88,12.65,3.25
+04,Campeche,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,16866.0,2.37,7.71,1.98
+04,Campeche,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,14441.0,2.03,6.6,1.7
+04,Campeche,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,73345.0,10.3,33.54,8.61
+04,Campeche,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,31517.0,4.43,14.41,3.7
+04,Campeche,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,65663.0,9.22,30.03,7.71
+04,Campeche,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,30556.0,4.29,13.97,3.59
+04,Campeche,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,35010.0,4.92,16.01,4.11
+04,Campeche,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,32213.0,4.52,14.73,3.78
+04,Campeche,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,35804.0,5.03,16.37,4.21
+04,Campeche,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,101459.0,14.25,46.4,11.92
+04,Campeche,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,163895.0,23.02,74.95,19.25
+04,Campeche,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,109929.0,15.44,50.27,12.91
+04,Campeche,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,47475.0,6.67,21.71,5.58
+04,Campeche,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,9779.0,1.37,4.47,1.15
+04,Campeche,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,11917.0,1.67,5.45,1.4
+04,Campeche,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,51943.0,7.3,23.75,6.1
+04,Campeche,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,5073.0,0.71,2.32,0.6
+04,Campeche,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,43896.0,6.17,20.07,5.16
+04,Campeche,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,832.0,0.12,0.38,0.1
+04,Campeche,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,149941.0,30.4,0.0,17.61
+04,Campeche,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,87525.0,17.74,0.0,10.28
+04,Campeche,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,22290.0,4.52,0.0,2.62
+04,Campeche,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,22031.0,4.47,0.0,2.59
+04,Campeche,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,54835.0,11.12,0.0,6.44
+04,Campeche,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,9987.0,2.02,0.0,1.17
+04,Campeche,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,115666.0,23.45,0.0,13.59
+04,Campeche,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,74736.0,15.15,0.0,8.78
+04,Campeche,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,34501.0,6.99,0.0,4.05
+04,Campeche,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,7447.0,1.51,0.0,0.87
+04,Campeche,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,149820.0,21.04,68.52,17.6
+04,Campeche,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,63978.0,8.99,29.26,7.51
+04,Campeche,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,133891.0,18.81,61.23,15.73
+04,Campeche,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,51594.0,7.25,23.59,6.06
+04,Campeche,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,198877.0,27.93,90.95,23.36
+04,Campeche,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,55505.0,7.8,25.38,6.52
+04,Campeche,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,33919.0,4.76,15.51,3.98
+04,Campeche,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,26215.0,3.68,11.99,3.08
+04,Campeche,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+05,Coahuila de Zaragoza,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1087212.0,39.12,100.0,33.76
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,151136.0,5.44,13.9,4.69
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,148837.0,5.36,13.69,4.62
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,88047.0,3.17,8.1,2.73
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,325064.0,11.7,29.9,10.09
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,149172.0,5.37,13.72,4.63
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,358157.0,12.89,32.94,11.12
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,209957.0,7.56,19.31,6.52
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,145345.0,5.23,13.37,4.51
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,153469.0,5.52,14.12,4.77
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,218808.0,7.87,20.13,6.79
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,549937.0,19.79,50.58,17.08
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,804583.0,28.95,74.0,24.98
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,548812.0,19.75,50.48,17.04
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,252695.0,9.09,23.24,7.85
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,54101.0,1.95,4.98,1.68
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,112536.0,4.05,10.35,3.49
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,214160.0,7.71,19.7,6.65
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,43466.0,1.56,4.0,1.35
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,356778.0,12.84,32.82,11.08
+05,Coahuila de Zaragoza,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,3172.0,0.11,0.29,0.1
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,763186.0,45.11,0.0,23.7
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,320059.0,18.92,0.0,9.94
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,56419.0,3.34,0.0,1.75
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,94823.0,5.61,0.0,2.94
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,96889.0,5.73,0.0,3.01
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,16872.0,1.0,0.0,0.52
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,316916.0,18.73,0.0,9.84
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,369954.0,21.87,0.0,11.49
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,106949.0,6.32,0.0,3.32
+05,Coahuila de Zaragoza,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,27054.0,1.6,0.0,0.84
+05,Coahuila de Zaragoza,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,813427.0,29.27,74.82,25.26
+05,Coahuila de Zaragoza,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,273222.0,9.83,25.13,8.48
+05,Coahuila de Zaragoza,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,538814.0,19.39,49.56,16.73
+05,Coahuila de Zaragoza,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,178177.0,6.41,16.39,5.53
+05,Coahuila de Zaragoza,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1041357.0,37.47,95.78,32.34
+05,Coahuila de Zaragoza,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,263904.0,9.5,24.27,8.19
+05,Coahuila de Zaragoza,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,174044.0,6.26,16.01,5.4
+05,Coahuila de Zaragoza,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,144277.0,5.19,13.27,4.48
+05,Coahuila de Zaragoza,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+06,Colima,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,258219.0,42.43,100.0,38.01
+06,Colima,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,44457.0,7.31,17.22,6.54
+06,Colima,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,42284.0,6.95,16.38,6.23
+06,Colima,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,22193.0,3.65,8.59,3.27
+06,Colima,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,84662.0,13.91,32.79,12.46
+06,Colima,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,42217.0,6.94,16.35,6.22
+06,Colima,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,99441.0,16.34,38.51,14.64
+06,Colima,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,55398.0,9.1,21.45,8.16
+06,Colima,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,43303.0,7.12,16.77,6.38
+06,Colima,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,50831.0,8.35,19.69,7.48
+06,Colima,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,47989.0,7.89,18.58,7.06
+06,Colima,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,111476.0,18.32,43.17,16.41
+06,Colima,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,197555.0,32.46,76.51,29.08
+06,Colima,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,126718.0,20.82,49.07,18.66
+06,Colima,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,55761.0,9.16,21.59,8.21
+06,Colima,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,14502.0,2.38,5.62,2.13
+06,Colima,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,19645.0,3.23,7.61,2.89
+06,Colima,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,61053.0,10.03,23.64,8.99
+06,Colima,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,13566.0,2.23,5.25,2.0
+06,Colima,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,79290.0,13.03,30.71,11.67
+06,Colima,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,3065.0,0.5,1.19,0.45
+06,Colima,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,119758.0,34.18,0.0,17.63
+06,Colima,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,81242.0,23.19,0.0,11.96
+06,Colima,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,16942.0,4.84,0.0,2.49
+06,Colima,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,15484.0,4.42,0.0,2.28
+06,Colima,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,17625.0,5.03,0.0,2.59
+06,Colima,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,8075.0,2.3,0.0,1.19
+06,Colima,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,66229.0,18.9,0.0,9.75
+06,Colima,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,53702.0,15.33,0.0,7.91
+06,Colima,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,10434.0,2.98,0.0,1.54
+06,Colima,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,2958.0,0.84,0.0,0.44
+06,Colima,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,169952.0,27.93,65.82,25.02
+06,Colima,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,77698.0,12.77,30.09,11.44
+06,Colima,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,145107.0,23.84,56.2,21.36
+06,Colima,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,53687.0,8.82,20.79,7.9
+06,Colima,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,244699.0,40.21,94.76,36.02
+06,Colima,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,61664.0,10.13,23.88,9.08
+06,Colima,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,33605.0,5.52,13.01,4.95
+06,Colima,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,26175.0,4.3,10.14,3.85
+06,Colima,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+07,Chiapas,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,801692.0,20.61,100.0,14.67
+07,Chiapas,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,96287.0,2.48,12.01,1.76
+07,Chiapas,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,62204.0,1.6,7.76,1.14
+07,Chiapas,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,55221.0,1.42,6.89,1.01
+07,Chiapas,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,237696.0,6.11,29.65,4.35
+07,Chiapas,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,100800.0,2.59,12.57,1.85
+07,Chiapas,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,142140.0,3.65,17.73,2.6
+07,Chiapas,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,71230.0,1.83,8.88,1.3
+07,Chiapas,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,110395.0,2.84,13.77,2.02
+07,Chiapas,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,90795.0,2.33,11.33,1.66
+07,Chiapas,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,140729.0,3.62,17.55,2.58
+07,Chiapas,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,295501.0,7.6,36.86,5.41
+07,Chiapas,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,583000.0,14.99,72.72,10.67
+07,Chiapas,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,303532.0,7.8,37.86,5.56
+07,Chiapas,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,106832.0,2.75,13.33,1.96
+07,Chiapas,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,12625.0,0.32,1.57,0.23
+07,Chiapas,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,39344.0,1.01,4.91,0.72
+07,Chiapas,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,131242.0,3.37,16.37,2.4
+07,Chiapas,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,8358.0,0.21,1.04,0.15
+07,Chiapas,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,116701.0,3.0,14.56,2.14
+07,Chiapas,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,14786.0,0.38,1.84,0.27
+07,Chiapas,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,798480.0,25.85,0.0,14.62
+07,Chiapas,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,895989.0,29.01,0.0,16.4
+07,Chiapas,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,201870.0,6.54,0.0,3.7
+07,Chiapas,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,208559.0,6.75,0.0,3.82
+07,Chiapas,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,142282.0,4.61,0.0,2.6
+07,Chiapas,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,115823.0,3.75,0.0,2.12
+07,Chiapas,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,802257.0,25.98,0.0,14.69
+07,Chiapas,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,328093.0,10.62,0.0,6.01
+07,Chiapas,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,118230.0,3.83,0.0,2.16
+07,Chiapas,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,11794.0,0.38,0.0,0.22
+07,Chiapas,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,485164.0,12.47,60.52,8.88
+07,Chiapas,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,159092.0,4.09,19.84,2.91
+07,Chiapas,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,484298.0,12.45,60.41,8.87
+07,Chiapas,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,82386.0,2.12,10.28,1.51
+07,Chiapas,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,718086.0,18.46,89.57,13.14
+07,Chiapas,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,137113.0,3.52,17.1,2.51
+07,Chiapas,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,96611.0,2.48,12.05,1.77
+07,Chiapas,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,70289.0,1.81,8.77,1.29
+07,Chiapas,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+08,Chihuahua,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1554888.0,46.72,100.0,41.5
+08,Chihuahua,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,249353.0,7.49,16.04,6.66
+08,Chihuahua,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,201683.0,6.06,12.97,5.38
+08,Chihuahua,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,72199.0,2.17,4.64,1.93
+08,Chihuahua,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,488062.0,14.66,31.39,13.03
+08,Chihuahua,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,206753.0,6.21,13.3,5.52
+08,Chihuahua,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,609336.0,18.31,39.19,16.26
+08,Chihuahua,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,370329.0,11.13,23.82,9.88
+08,Chihuahua,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,293648.0,8.82,18.89,7.84
+08,Chihuahua,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,240540.0,7.23,15.47,6.42
+08,Chihuahua,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,257156.0,7.73,16.54,6.86
+08,Chihuahua,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,625378.0,18.79,40.22,16.69
+08,Chihuahua,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1168725.0,35.11,75.16,31.19
+08,Chihuahua,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,757387.0,22.76,48.71,20.22
+08,Chihuahua,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,363881.0,10.93,23.4,9.71
+08,Chihuahua,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,57358.0,1.72,3.69,1.53
+08,Chihuahua,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,142553.0,4.28,9.17,3.8
+08,Chihuahua,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,277639.0,8.34,17.86,7.41
+08,Chihuahua,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,30692.0,0.92,1.97,0.82
+08,Chihuahua,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,641640.0,19.28,41.27,17.13
+08,Chihuahua,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,11474.0,0.34,0.74,0.31
+08,Chihuahua,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,667751.0,37.65,0.0,17.82
+08,Chihuahua,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,265621.0,14.98,0.0,7.09
+08,Chihuahua,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,87872.0,4.95,0.0,2.35
+08,Chihuahua,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,46353.0,2.61,0.0,1.24
+08,Chihuahua,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,61932.0,3.49,0.0,1.65
+08,Chihuahua,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,24449.0,1.38,0.0,0.65
+08,Chihuahua,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,377688.0,21.3,0.0,10.08
+08,Chihuahua,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,254328.0,14.34,0.0,6.79
+08,Chihuahua,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,122354.0,6.9,0.0,3.27
+08,Chihuahua,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,38377.0,2.16,0.0,1.02
+08,Chihuahua,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1166947.0,35.06,75.05,31.15
+08,Chihuahua,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,442263.0,13.29,28.44,11.8
+08,Chihuahua,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,730586.0,21.95,46.99,19.5
+08,Chihuahua,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,315192.0,9.47,20.27,8.41
+08,Chihuahua,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1436593.0,43.16,92.39,38.34
+08,Chihuahua,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,490404.0,14.73,31.54,13.09
+08,Chihuahua,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,279155.0,8.39,17.95,7.45
+08,Chihuahua,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,191663.0,5.76,12.33,5.12
+08,Chihuahua,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+09,Ciudad de México,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,3932533.0,47.36,100.0,43.6
+09,Ciudad de México,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,688205.0,8.29,17.5,7.63
+09,Ciudad de México,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,634236.0,7.64,16.13,7.03
+09,Ciudad de México,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,269325.0,3.24,6.85,2.99
+09,Ciudad de México,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,992162.0,11.95,25.23,11.0
+09,Ciudad de México,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,626236.0,7.54,15.92,6.94
+09,Ciudad de México,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,2125396.0,25.6,54.05,23.56
+09,Ciudad de México,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,1570610.0,18.92,39.94,17.41
+09,Ciudad de México,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,1068220.0,12.86,27.16,11.84
+09,Ciudad de México,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,982235.0,11.83,24.98,10.89
+09,Ciudad de México,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,706376.0,8.51,17.96,7.83
+09,Ciudad de México,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,2068454.0,24.91,52.6,22.93
+09,Ciudad de México,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,3024023.0,36.42,76.9,33.52
+09,Ciudad de México,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,2292281.0,27.61,58.29,25.41
+09,Ciudad de México,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,516958.0,6.23,13.15,5.73
+09,Ciudad de México,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,234766.0,2.83,5.97,2.6
+09,Ciudad de México,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,372376.0,4.48,9.47,4.13
+09,Ciudad de México,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,1510970.0,18.2,38.42,16.75
+09,Ciudad de México,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,180728.0,2.18,4.6,2.0
+09,Ciudad de México,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,2112538.0,25.44,53.72,23.42
+09,Ciudad de México,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,8308.0,0.1,0.21,0.09
+09,Ciudad de México,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,1982957.0,45.37,0.0,21.98
+09,Ciudad de México,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,619836.0,14.18,0.0,6.87
+09,Ciudad de México,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,247948.0,5.67,0.0,2.75
+09,Ciudad de México,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,265304.0,6.07,0.0,2.94
+09,Ciudad de México,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,532604.0,12.19,0.0,5.9
+09,Ciudad de México,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,84346.0,1.93,0.0,0.94
+09,Ciudad de México,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,532208.0,12.18,0.0,5.9
+09,Ciudad de México,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,430231.0,9.84,0.0,4.77
+09,Ciudad de México,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,338349.0,7.74,0.0,3.75
+09,Ciudad de México,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,147966.0,3.39,0.0,1.64
+09,Ciudad de México,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,3115451.0,37.52,79.22,34.54
+09,Ciudad de México,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,1716614.0,20.67,43.65,19.03
+09,Ciudad de México,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,2406323.0,28.98,61.19,26.68
+09,Ciudad de México,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,823787.0,9.92,20.95,9.13
+09,Ciudad de México,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,3736396.0,45.0,95.01,41.42
+09,Ciudad de México,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,1009863.0,12.16,25.68,11.2
+09,Ciudad de México,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,529930.0,6.38,13.48,5.87
+09,Ciudad de México,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,651356.0,7.84,16.56,7.22
+09,Ciudad de México,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+10,Durango,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,584995.0,37.93,100.0,32.61
+10,Durango,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,72588.0,4.71,12.41,4.05
+10,Durango,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,63691.0,4.13,10.89,3.55
+10,Durango,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,40751.0,2.64,6.97,2.27
+10,Durango,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,159736.0,10.36,27.31,8.9
+10,Durango,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,98168.0,6.37,16.78,5.47
+10,Durango,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,146726.0,9.51,25.08,8.18
+10,Durango,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,94247.0,6.11,16.11,5.25
+10,Durango,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,73934.0,4.79,12.64,4.12
+10,Durango,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,78082.0,5.06,13.35,4.35
+10,Durango,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,141457.0,9.17,24.18,7.88
+10,Durango,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,240759.0,15.61,41.16,13.42
+10,Durango,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,443534.0,28.76,75.82,24.72
+10,Durango,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,280856.0,18.21,48.01,15.66
+10,Durango,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,115066.0,7.46,19.67,6.41
+10,Durango,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,11972.0,0.78,2.05,0.67
+10,Durango,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,58655.0,3.8,10.03,3.27
+10,Durango,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,107831.0,6.99,18.43,6.01
+10,Durango,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,10362.0,0.67,1.77,0.58
+10,Durango,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,208521.0,13.52,35.64,11.62
+10,Durango,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,6635.0,0.43,1.13,0.37
+10,Durango,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,310408.0,32.43,0.0,17.3
+10,Durango,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,180503.0,18.86,0.0,10.06
+10,Durango,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,40474.0,4.23,0.0,2.26
+10,Durango,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,42704.0,4.46,0.0,2.38
+10,Durango,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,75648.0,7.9,0.0,4.22
+10,Durango,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,17230.0,1.8,0.0,0.96
+10,Durango,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,186376.0,19.47,0.0,10.39
+10,Durango,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,98508.0,10.29,0.0,5.49
+10,Durango,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,76242.0,7.96,0.0,4.25
+10,Durango,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,34585.0,3.61,0.0,1.93
+10,Durango,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,382147.0,24.78,65.32,21.3
+10,Durango,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,153731.0,9.97,26.28,8.57
+10,Durango,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,313029.0,20.3,53.51,17.45
+10,Durango,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,127089.0,8.24,21.72,7.08
+10,Durango,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,531718.0,34.48,90.89,29.64
+10,Durango,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,215195.0,13.95,36.79,12.0
+10,Durango,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,123085.0,7.98,21.04,6.86
+10,Durango,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,96620.0,6.27,16.52,5.39
+10,Durango,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+11,Guanajuato,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1583189.0,31.58,100.0,26.96
+11,Guanajuato,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,264188.0,5.27,16.69,4.5
+11,Guanajuato,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,195347.0,3.9,12.34,3.33
+11,Guanajuato,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,105355.0,2.1,6.65,1.79
+11,Guanajuato,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,471807.0,9.41,29.8,8.04
+11,Guanajuato,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,201135.0,4.01,12.7,3.43
+11,Guanajuato,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,401736.0,8.01,25.38,6.84
+11,Guanajuato,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,309124.0,6.17,19.53,5.26
+11,Guanajuato,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,256919.0,5.13,16.23,4.38
+11,Guanajuato,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,241457.0,4.82,15.25,4.11
+11,Guanajuato,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,238649.0,4.76,15.07,4.06
+11,Guanajuato,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,684197.0,13.65,43.22,11.65
+11,Guanajuato,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1160727.0,23.16,73.32,19.77
+11,Guanajuato,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,652994.0,13.03,41.25,11.12
+11,Guanajuato,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,273236.0,5.45,17.26,4.65
+11,Guanajuato,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,85142.0,1.7,5.38,1.45
+11,Guanajuato,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,138698.0,2.77,8.76,2.36
+11,Guanajuato,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,259243.0,5.17,16.37,4.42
+11,Guanajuato,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,51944.0,1.04,3.28,0.88
+11,Guanajuato,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,352443.0,7.03,22.26,6.0
+11,Guanajuato,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,14603.0,0.29,0.92,0.25
+11,Guanajuato,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,1630369.0,47.54,0.0,27.77
+11,Guanajuato,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,607537.0,17.72,0.0,10.35
+11,Guanajuato,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,114537.0,3.34,0.0,1.95
+11,Guanajuato,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,187424.0,5.47,0.0,3.19
+11,Guanajuato,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,168734.0,4.92,0.0,2.87
+11,Guanajuato,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,26131.0,0.76,0.0,0.45
+11,Guanajuato,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,481194.0,14.03,0.0,8.2
+11,Guanajuato,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,433434.0,12.64,0.0,7.38
+11,Guanajuato,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,124527.0,3.63,0.0,2.12
+11,Guanajuato,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,23212.0,0.68,0.0,0.4
+11,Guanajuato,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,942358.0,18.8,59.52,16.05
+11,Guanajuato,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,396187.0,7.9,25.02,6.75
+11,Guanajuato,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,673117.0,13.43,42.52,11.46
+11,Guanajuato,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,201180.0,4.01,12.71,3.43
+11,Guanajuato,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1462077.0,29.17,92.35,24.9
+11,Guanajuato,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,314221.0,6.27,19.85,5.35
+11,Guanajuato,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,214140.0,4.27,13.53,3.65
+11,Guanajuato,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,149541.0,2.98,9.45,2.55
+11,Guanajuato,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+12,Guerrero,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,699638.0,26.17,100.0,21.3
+12,Guerrero,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,93571.0,3.5,13.37,2.85
+12,Guerrero,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,107753.0,4.03,15.4,3.28
+12,Guerrero,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,90605.0,3.39,12.95,2.76
+12,Guerrero,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,263285.0,9.85,37.63,8.02
+12,Guerrero,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,120623.0,4.51,17.24,3.67
+12,Guerrero,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,173670.0,6.5,24.82,5.29
+12,Guerrero,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,77593.0,2.9,11.09,2.36
+12,Guerrero,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,116216.0,4.35,16.61,3.54
+12,Guerrero,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,81162.0,3.04,11.6,2.47
+12,Guerrero,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,170110.0,6.36,24.31,5.18
+12,Guerrero,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,303070.0,11.34,43.32,9.23
+12,Guerrero,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,498696.0,18.65,71.28,15.18
+12,Guerrero,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,344464.0,12.88,49.23,10.49
+12,Guerrero,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,142736.0,5.34,20.4,4.35
+12,Guerrero,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,14237.0,0.53,2.03,0.43
+12,Guerrero,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,41345.0,1.55,5.91,1.26
+12,Guerrero,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,182872.0,6.84,26.14,5.57
+12,Guerrero,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,21074.0,0.79,3.01,0.64
+12,Guerrero,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,81057.0,3.03,11.59,2.47
+12,Guerrero,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,4120.0,0.15,0.59,0.13
+12,Guerrero,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,404666.0,20.5,0.0,12.32
+12,Guerrero,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,330147.0,16.73,0.0,10.05
+12,Guerrero,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,126678.0,6.42,0.0,3.86
+12,Guerrero,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,89676.0,4.54,0.0,2.73
+12,Guerrero,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,233324.0,11.82,0.0,7.1
+12,Guerrero,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,117039.0,5.93,0.0,3.56
+12,Guerrero,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,569124.0,28.83,0.0,17.33
+12,Guerrero,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,155264.0,7.87,0.0,4.73
+12,Guerrero,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,164169.0,8.32,0.0,5.0
+12,Guerrero,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,27801.0,1.41,0.0,0.85
+12,Guerrero,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,472662.0,17.68,67.56,14.39
+12,Guerrero,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,194728.0,7.28,27.83,5.93
+12,Guerrero,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,350090.0,13.09,50.04,10.66
+12,Guerrero,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,160301.0,6.0,22.91,4.88
+12,Guerrero,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,612346.0,22.9,87.52,18.64
+12,Guerrero,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,200394.0,7.5,28.64,6.1
+12,Guerrero,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,196557.0,7.35,28.09,5.98
+12,Guerrero,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,131405.0,4.92,18.78,4.0
+12,Guerrero,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+13,Hidalgo,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,862666.0,33.05,100.0,28.18
+13,Hidalgo,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,154970.0,5.94,17.96,5.06
+13,Hidalgo,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,166186.0,6.37,19.26,5.43
+13,Hidalgo,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,56258.0,2.16,6.52,1.84
+13,Hidalgo,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,250966.0,9.61,29.09,8.2
+13,Hidalgo,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,213913.0,8.19,24.8,6.99
+13,Hidalgo,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,218802.0,8.38,25.36,7.15
+13,Hidalgo,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,187338.0,7.18,21.72,6.12
+13,Hidalgo,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,111132.0,4.26,12.88,3.63
+13,Hidalgo,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,120382.0,4.61,13.95,3.93
+13,Hidalgo,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,199397.0,7.64,23.11,6.51
+13,Hidalgo,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,413546.0,15.84,47.94,13.51
+13,Hidalgo,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,623862.0,23.9,72.32,20.38
+13,Hidalgo,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,439433.0,16.83,50.94,14.36
+13,Hidalgo,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,168825.0,6.47,19.57,5.52
+13,Hidalgo,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,49655.0,1.9,5.76,1.62
+13,Hidalgo,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,72645.0,2.78,8.42,2.37
+13,Hidalgo,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,207911.0,7.96,24.1,6.79
+13,Hidalgo,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,35204.0,1.35,4.08,1.15
+13,Hidalgo,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,74672.0,2.86,8.66,2.44
+13,Hidalgo,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,2125.0,0.08,0.25,0.07
+13,Hidalgo,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,348046.0,19.91,0.0,11.37
+13,Hidalgo,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,466943.0,26.72,0.0,15.25
+13,Hidalgo,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,120393.0,6.89,0.0,3.93
+13,Hidalgo,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,95249.0,5.45,0.0,3.11
+13,Hidalgo,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,123661.0,7.08,0.0,4.04
+13,Hidalgo,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,96574.0,5.53,0.0,3.15
+13,Hidalgo,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,367348.0,21.02,0.0,12.0
+13,Hidalgo,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,205094.0,11.74,0.0,6.7
+13,Hidalgo,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,81570.0,4.67,0.0,2.66
+13,Hidalgo,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,37386.0,2.14,0.0,1.22
+13,Hidalgo,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,625453.0,23.96,72.5,20.43
+13,Hidalgo,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,213505.0,8.18,24.75,6.97
+13,Hidalgo,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,503146.0,19.28,58.32,16.44
+13,Hidalgo,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,243019.0,9.31,28.17,7.94
+13,Hidalgo,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,798984.0,30.61,92.62,26.1
+13,Hidalgo,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,242266.0,9.28,28.08,7.91
+13,Hidalgo,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,227842.0,8.73,26.41,7.44
+13,Hidalgo,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,184862.0,7.08,21.43,6.04
+13,Hidalgo,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+14,Jalisco,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,2830522.0,39.0,100.0,34.53
+14,Jalisco,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,486153.0,6.7,17.18,5.93
+14,Jalisco,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,539221.0,7.43,19.05,6.58
+14,Jalisco,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,276402.0,3.81,9.77,3.37
+14,Jalisco,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,971976.0,13.39,34.34,11.86
+14,Jalisco,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,576537.0,7.94,20.37,7.03
+14,Jalisco,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,1271670.0,17.52,44.93,15.51
+14,Jalisco,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,932529.0,12.85,32.95,11.38
+14,Jalisco,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,790059.0,10.89,27.91,9.64
+14,Jalisco,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,778363.0,10.73,27.5,9.5
+14,Jalisco,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,744119.0,10.25,26.29,9.08
+14,Jalisco,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,1475477.0,20.33,52.13,18.0
+14,Jalisco,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,2099248.0,28.93,74.16,25.61
+14,Jalisco,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,1615512.0,22.26,57.07,19.71
+14,Jalisco,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,654115.0,9.01,23.11,7.98
+14,Jalisco,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,225918.0,3.11,7.98,2.76
+14,Jalisco,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,359670.0,4.96,12.71,4.39
+14,Jalisco,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,822607.0,11.33,29.06,10.04
+14,Jalisco,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,128037.0,1.76,4.52,1.56
+14,Jalisco,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,1515699.0,20.88,53.55,18.49
+14,Jalisco,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,24440.0,0.34,0.86,0.3
+14,Jalisco,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,1464936.0,33.09,0.0,17.87
+14,Jalisco,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,1100496.0,24.86,0.0,13.43
+14,Jalisco,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,151227.0,3.42,0.0,1.85
+14,Jalisco,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,271127.0,6.12,0.0,3.31
+14,Jalisco,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,195736.0,4.42,0.0,2.39
+14,Jalisco,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,132768.0,3.0,0.0,1.62
+14,Jalisco,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,861158.0,19.45,0.0,10.51
+14,Jalisco,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,796879.0,18.0,0.0,9.72
+14,Jalisco,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,319551.0,7.22,0.0,3.9
+14,Jalisco,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,58403.0,1.32,0.0,0.71
+14,Jalisco,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1948878.0,26.85,68.85,23.78
+14,Jalisco,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,1194648.0,16.46,42.21,14.57
+14,Jalisco,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,1656161.0,22.82,58.51,20.21
+14,Jalisco,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,814978.0,11.23,28.79,9.94
+14,Jalisco,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,2618325.0,36.08,92.5,31.94
+14,Jalisco,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,815453.0,11.24,28.81,9.95
+14,Jalisco,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,555951.0,7.66,19.64,6.78
+14,Jalisco,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,475389.0,6.55,16.8,5.8
+14,Jalisco,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+15,Estado de México,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,5195746.0,36.54,100.0,31.21
+15,Estado de México,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,1057390.0,7.44,20.35,6.35
+15,Estado de México,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,752798.0,5.29,14.49,4.52
+15,Estado de México,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,355212.0,2.5,6.84,2.13
+15,Estado de México,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,1479522.0,10.4,28.48,8.89
+15,Estado de México,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,938273.0,6.6,18.06,5.64
+15,Estado de México,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,1929245.0,13.57,37.13,11.59
+15,Estado de México,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,1495771.0,10.52,28.79,8.99
+15,Estado de México,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,830303.0,5.84,15.98,4.99
+15,Estado de México,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,918924.0,6.46,17.69,5.52
+15,Estado de México,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,1034675.0,7.28,19.91,6.22
+15,Estado de México,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,2461309.0,17.31,47.37,14.79
+15,Estado de México,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,3937677.0,27.69,75.79,23.65
+15,Estado de México,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,2524483.0,17.75,48.59,15.17
+15,Estado de México,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,953378.0,6.7,18.35,5.73
+15,Estado de México,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,364216.0,2.56,7.01,2.19
+15,Estado de México,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,412320.0,2.9,7.94,2.48
+15,Estado de México,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,1256960.0,8.84,24.19,7.55
+15,Estado de México,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,190723.0,1.34,3.67,1.15
+15,Estado de México,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,2250991.0,15.83,43.32,13.52
+15,Estado de México,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,30150.0,0.21,0.58,0.18
+15,Estado de México,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,3260033.0,36.12,0.0,19.58
+15,Estado de México,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,1899843.0,21.05,0.0,11.41
+15,Estado de México,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,453513.0,5.03,0.0,2.72
+15,Estado de México,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,711927.0,7.89,0.0,4.28
+15,Estado de México,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,1035727.0,11.48,0.0,6.22
+15,Estado de México,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,358254.0,3.97,0.0,2.15
+15,Estado de México,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,993110.0,11.0,0.0,5.97
+15,Estado de México,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,1240827.0,13.75,0.0,7.45
+15,Estado de México,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,709358.0,7.86,0.0,4.26
+15,Estado de México,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,118964.0,1.32,0.0,0.71
+15,Estado de México,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,4090429.0,28.76,78.73,24.57
+15,Estado de México,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,1702931.0,11.98,32.78,10.23
+15,Estado de México,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,3134646.0,22.04,60.33,18.83
+15,Estado de México,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,1081547.0,7.61,20.82,6.5
+15,Estado de México,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,4772031.0,33.56,91.84,28.67
+15,Estado de México,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,1349823.0,9.49,25.98,8.11
+15,Estado de México,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,944474.0,6.64,18.18,5.67
+15,Estado de México,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,781803.0,5.5,15.05,4.7
+15,Estado de México,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,10585.0,0.07,0.2,0.06
+16,Michoacán de Ocampo,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1390535.0,35.94,100.0,30.59
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,172242.0,4.45,12.39,3.79
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,159451.0,4.12,11.47,3.51
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,85065.0,2.2,6.12,1.87
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,345530.0,8.93,24.85,7.6
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,194523.0,5.03,13.99,4.28
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,362869.0,9.38,26.1,7.98
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,239923.0,6.2,17.25,5.28
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,206463.0,5.34,14.85,4.54
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,189756.0,4.91,13.65,4.18
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,248761.0,6.43,17.89,5.47
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,569683.0,14.73,40.97,12.53
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1014090.0,26.21,72.93,22.31
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,612295.0,15.83,44.03,13.47
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,313562.0,8.11,22.55,6.9
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,46256.0,1.2,3.33,1.02
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,141023.0,3.65,10.14,3.1
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,233716.0,6.04,16.81,5.14
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,46944.0,1.21,3.38,1.03
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,362777.0,9.38,26.09,7.98
+16,Michoacán de Ocampo,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,9100.0,0.24,0.65,0.2
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,766509.0,30.93,0.0,16.86
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,462324.0,18.66,0.0,10.17
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,143686.0,5.8,0.0,3.16
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,57093.0,2.3,0.0,1.26
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,180605.0,7.29,0.0,3.97
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,79686.0,3.22,0.0,1.75
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,605406.0,24.43,0.0,13.32
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,317916.0,12.83,0.0,6.99
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,151425.0,6.11,0.0,3.33
+16,Michoacán de Ocampo,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,62533.0,2.52,0.0,1.38
+16,Michoacán de Ocampo,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,891823.0,23.05,64.14,19.62
+16,Michoacán de Ocampo,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,437511.0,11.31,31.46,9.63
+16,Michoacán de Ocampo,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,693485.0,17.93,49.87,15.26
+16,Michoacán de Ocampo,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,387284.0,10.01,27.85,8.52
+16,Michoacán de Ocampo,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1281308.0,33.12,92.14,28.19
+16,Michoacán de Ocampo,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,278109.0,7.19,20.0,6.12
+16,Michoacán de Ocampo,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,262334.0,6.78,18.87,5.77
+16,Michoacán de Ocampo,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,225831.0,5.84,16.24,4.97
+16,Michoacán de Ocampo,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+17,Morelos,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,578924.0,37.4,100.0,30.97
+17,Morelos,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,109534.0,7.08,18.92,5.86
+17,Morelos,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,89603.0,5.79,15.48,4.79
+17,Morelos,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,50004.0,3.23,8.64,2.68
+17,Morelos,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,211697.0,13.68,36.57,11.33
+17,Morelos,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,107251.0,6.93,18.53,5.74
+17,Morelos,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,195155.0,12.61,33.71,10.44
+17,Morelos,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,122802.0,7.93,21.21,6.57
+17,Morelos,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,95467.0,6.17,16.49,5.11
+17,Morelos,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,101845.0,6.58,17.59,5.45
+17,Morelos,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,138287.0,8.93,23.89,7.4
+17,Morelos,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,255374.0,16.5,44.11,13.66
+17,Morelos,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,412338.0,26.64,71.22,22.06
+17,Morelos,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,281685.0,18.2,48.66,15.07
+17,Morelos,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,122307.0,7.9,21.13,6.54
+17,Morelos,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,27864.0,1.8,4.81,1.49
+17,Morelos,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,50954.0,3.29,8.8,2.73
+17,Morelos,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,154761.0,10.0,26.73,8.28
+17,Morelos,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,28582.0,1.85,4.94,1.53
+17,Morelos,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,208417.0,13.46,36.0,11.15
+17,Morelos,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,5270.0,0.34,0.91,0.28
+17,Morelos,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,430773.0,44.46,0.0,23.05
+17,Morelos,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,186311.0,19.23,0.0,9.97
+17,Morelos,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,39586.0,4.09,0.0,2.12
+17,Morelos,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,65775.0,6.79,0.0,3.52
+17,Morelos,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,88401.0,9.12,0.0,4.73
+17,Morelos,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,11827.0,1.22,0.0,0.63
+17,Morelos,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,131085.0,13.53,0.0,7.01
+17,Morelos,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,149116.0,15.39,0.0,7.98
+17,Morelos,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,64449.0,6.65,0.0,3.45
+17,Morelos,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,15727.0,1.62,0.0,0.84
+17,Morelos,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,382304.0,24.7,66.04,20.45
+17,Morelos,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,161202.0,10.41,27.85,8.62
+17,Morelos,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,321869.0,20.79,55.6,17.22
+17,Morelos,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,105255.0,6.8,18.18,5.63
+17,Morelos,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,536922.0,34.69,92.74,28.72
+17,Morelos,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,175585.0,11.34,30.33,9.39
+17,Morelos,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,106606.0,6.89,18.41,5.7
+17,Morelos,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,101130.0,6.53,17.47,5.41
+17,Morelos,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+18,Nayarit,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,449917.0,43.16,100.0,38.9
+18,Nayarit,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,64064.0,6.15,14.24,5.54
+18,Nayarit,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,51720.0,4.96,11.5,4.47
+18,Nayarit,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,34694.0,3.33,7.71,3.0
+18,Nayarit,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,133652.0,12.82,29.71,11.56
+18,Nayarit,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,67586.0,6.48,15.02,5.84
+18,Nayarit,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,146660.0,14.07,32.6,12.68
+18,Nayarit,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,85564.0,8.21,19.02,7.4
+18,Nayarit,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,74137.0,7.11,16.48,6.41
+18,Nayarit,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,68615.0,6.58,15.25,5.93
+18,Nayarit,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,97400.0,9.34,21.65,8.42
+18,Nayarit,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,215335.0,20.66,47.86,18.62
+18,Nayarit,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,341600.0,32.77,75.93,29.54
+18,Nayarit,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,223854.0,21.47,49.75,19.36
+18,Nayarit,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,103261.0,9.91,22.95,8.93
+18,Nayarit,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,14849.0,1.42,3.3,1.28
+18,Nayarit,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,41172.0,3.95,9.15,3.56
+18,Nayarit,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,95985.0,9.21,21.33,8.3
+18,Nayarit,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,19300.0,1.85,4.29,1.67
+18,Nayarit,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,169778.0,16.29,37.74,14.68
+18,Nayarit,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,2536.0,0.24,0.56,0.22
+18,Nayarit,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,166969.0,28.18,0.0,14.44
+18,Nayarit,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,149001.0,25.15,0.0,12.88
+18,Nayarit,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,25300.0,4.27,0.0,2.19
+18,Nayarit,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,19690.0,3.32,0.0,1.7
+18,Nayarit,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,38848.0,6.56,0.0,3.36
+18,Nayarit,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,18664.0,3.15,0.0,1.61
+18,Nayarit,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,179468.0,30.29,0.0,15.52
+18,Nayarit,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,69535.0,11.74,0.0,6.01
+18,Nayarit,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,17437.0,2.94,0.0,1.51
+18,Nayarit,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,16652.0,2.81,0.0,1.44
+18,Nayarit,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,283875.0,27.23,63.09,24.54
+18,Nayarit,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,108053.0,10.37,24.02,9.34
+18,Nayarit,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,221408.0,21.24,49.21,19.14
+18,Nayarit,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,89089.0,8.55,19.8,7.7
+18,Nayarit,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,416542.0,39.96,92.58,36.02
+18,Nayarit,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,119265.0,11.44,26.51,10.31
+18,Nayarit,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,82038.0,7.87,18.23,7.09
+18,Nayarit,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,65626.0,6.3,14.59,5.67
+18,Nayarit,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,789.0,0.08,0.18,0.07
+19,Nuevo León,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,2507514.0,46.74,100.0,43.9
+19,Nuevo León,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,470343.0,8.77,18.76,8.23
+19,Nuevo León,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,408524.0,7.62,16.29,7.15
+19,Nuevo León,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,231977.0,4.32,9.25,4.06
+19,Nuevo León,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,797616.0,14.87,31.81,13.96
+19,Nuevo León,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,526042.0,9.81,20.98,9.21
+19,Nuevo León,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,1306458.0,24.35,52.1,22.87
+19,Nuevo León,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,810133.0,15.1,32.31,14.18
+19,Nuevo León,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,578537.0,10.78,23.07,10.13
+19,Nuevo León,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,540202.0,10.07,21.54,9.46
+19,Nuevo León,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,627134.0,11.69,25.01,10.98
+19,Nuevo León,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,1161238.0,21.65,46.31,20.33
+19,Nuevo León,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1882445.0,35.09,75.07,32.95
+19,Nuevo León,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,1326679.0,24.73,52.91,23.22
+19,Nuevo León,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,467602.0,8.72,18.65,8.19
+19,Nuevo León,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,163199.0,3.04,6.51,2.86
+19,Nuevo León,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,311625.0,5.81,12.43,5.46
+19,Nuevo León,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,686233.0,12.79,27.37,12.01
+19,Nuevo León,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,91892.0,1.71,3.66,1.61
+19,Nuevo León,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,1336545.0,24.91,53.3,23.4
+19,Nuevo León,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,6257.0,0.12,0.25,0.11
+19,Nuevo León,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,1100704.0,38.53,0.0,19.27
+19,Nuevo León,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,506886.0,17.74,0.0,8.87
+19,Nuevo León,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,106846.0,3.74,0.0,1.87
+19,Nuevo León,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,112438.0,3.94,0.0,1.97
+19,Nuevo León,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,242946.0,8.5,0.0,4.25
+19,Nuevo León,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,68861.0,2.41,0.0,1.21
+19,Nuevo León,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,395863.0,13.86,0.0,6.93
+19,Nuevo León,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,420705.0,14.73,0.0,7.36
+19,Nuevo León,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,209082.0,7.32,0.0,3.66
+19,Nuevo León,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,122633.0,4.29,0.0,2.15
+19,Nuevo León,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1870953.0,34.88,74.61,32.75
+19,Nuevo León,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,890813.0,16.61,35.53,15.59
+19,Nuevo León,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,1507382.0,28.1,60.11,26.39
+19,Nuevo León,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,710447.0,13.24,28.33,12.44
+19,Nuevo León,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,2355412.0,43.91,93.93,41.23
+19,Nuevo León,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,948550.0,17.68,37.83,16.61
+19,Nuevo León,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,530606.0,9.89,21.16,9.29
+19,Nuevo León,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,622018.0,11.6,24.81,10.89
+19,Nuevo León,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+20,Oaxaca,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,870362.0,28.51,100.0,22.4
+20,Oaxaca,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,135355.0,4.43,15.55,3.48
+20,Oaxaca,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,150159.0,4.92,17.25,3.86
+20,Oaxaca,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,90186.0,2.95,10.36,2.32
+20,Oaxaca,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,284776.0,9.33,32.72,7.33
+20,Oaxaca,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,165326.0,5.42,19.0,4.25
+20,Oaxaca,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,231586.0,7.59,26.61,5.96
+20,Oaxaca,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,138861.0,4.55,15.95,3.57
+20,Oaxaca,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,137799.0,4.51,15.83,3.55
+20,Oaxaca,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,143197.0,4.69,16.45,3.69
+20,Oaxaca,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,188949.0,6.19,21.71,4.86
+20,Oaxaca,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,351950.0,11.53,40.44,9.06
+20,Oaxaca,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,568357.0,18.62,65.3,14.63
+20,Oaxaca,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,443517.0,14.53,50.96,11.41
+20,Oaxaca,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,181550.0,5.95,20.86,4.67
+20,Oaxaca,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,49134.0,1.61,5.65,1.26
+20,Oaxaca,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,56417.0,1.85,6.48,1.45
+20,Oaxaca,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,214406.0,7.02,24.63,5.52
+20,Oaxaca,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,26289.0,0.86,3.02,0.68
+20,Oaxaca,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,89693.0,2.94,10.31,2.31
+20,Oaxaca,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,10167.0,0.33,1.17,0.26
+20,Oaxaca,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,412016.0,18.88,0.0,10.6
+20,Oaxaca,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,462392.0,21.19,0.0,11.9
+20,Oaxaca,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,157410.0,7.21,0.0,4.05
+20,Oaxaca,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,179386.0,8.22,0.0,4.62
+20,Oaxaca,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,264411.0,12.12,0.0,6.81
+20,Oaxaca,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,141086.0,6.46,0.0,3.63
+20,Oaxaca,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,460078.0,21.08,0.0,11.84
+20,Oaxaca,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,245984.0,11.27,0.0,6.33
+20,Oaxaca,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,90333.0,4.14,0.0,2.32
+20,Oaxaca,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,87564.0,4.01,0.0,2.25
+20,Oaxaca,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,638178.0,20.91,73.32,16.42
+20,Oaxaca,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,195084.0,6.39,22.41,5.02
+20,Oaxaca,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,555872.0,18.21,63.87,14.31
+20,Oaxaca,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,229391.0,7.51,26.36,5.9
+20,Oaxaca,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,802850.0,26.3,92.24,20.66
+20,Oaxaca,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,216242.0,7.08,24.85,5.57
+20,Oaxaca,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,156555.0,5.13,17.99,4.03
+20,Oaxaca,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,128532.0,4.21,14.77,3.31
+20,Oaxaca,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+21,Puebla,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1679147.0,32.46,100.0,27.4
+21,Puebla,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,305439.0,5.91,18.19,4.98
+21,Puebla,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,342427.0,6.62,20.39,5.59
+21,Puebla,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,131929.0,2.55,7.86,2.15
+21,Puebla,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,590712.0,11.42,35.18,9.64
+21,Puebla,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,321506.0,6.22,19.15,5.25
+21,Puebla,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,569747.0,11.01,33.93,9.3
+21,Puebla,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,426091.0,8.24,25.38,6.95
+21,Puebla,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,320613.0,6.2,19.09,5.23
+21,Puebla,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,289784.0,5.6,17.26,4.73
+21,Puebla,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,437780.0,8.46,26.07,7.14
+21,Puebla,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,807349.0,15.61,48.08,13.17
+21,Puebla,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1240076.0,23.97,73.85,20.23
+21,Puebla,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,805414.0,15.57,47.97,13.14
+21,Puebla,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,360320.0,6.97,21.46,5.88
+21,Puebla,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,71171.0,1.38,4.24,1.16
+21,Puebla,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,116038.0,2.24,6.91,1.89
+21,Puebla,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,327513.0,6.33,19.5,5.34
+21,Puebla,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,71210.0,1.38,4.24,1.16
+21,Puebla,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,604111.0,11.68,35.98,9.86
+21,Puebla,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,6741.0,0.13,0.4,0.11
+21,Puebla,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,971215.0,27.8,0.0,15.85
+21,Puebla,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,759210.0,21.73,0.0,12.39
+21,Puebla,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,274653.0,7.86,0.0,4.48
+21,Puebla,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,300297.0,8.6,0.0,4.9
+21,Puebla,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,420814.0,12.05,0.0,6.87
+21,Puebla,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,180399.0,5.16,0.0,2.94
+21,Puebla,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,607057.0,17.38,0.0,9.91
+21,Puebla,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,318811.0,9.13,0.0,5.2
+21,Puebla,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,127700.0,3.66,0.0,2.08
+21,Puebla,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,33666.0,0.96,0.0,0.55
+21,Puebla,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1284795.0,24.84,76.51,20.96
+21,Puebla,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,434805.0,8.41,25.89,7.09
+21,Puebla,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,1041030.0,20.13,62.0,16.99
+21,Puebla,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,460000.0,8.89,27.39,7.51
+21,Puebla,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1576305.0,30.47,93.88,25.72
+21,Puebla,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,475321.0,9.19,28.31,7.76
+21,Puebla,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,345121.0,6.67,20.55,5.63
+21,Puebla,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,303730.0,5.87,18.09,4.96
+21,Puebla,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+22,Querétaro,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,925318.0,43.94,100.0,38.98
+22,Querétaro,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,240221.0,11.41,25.96,10.12
+22,Querétaro,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,198729.0,9.44,21.48,8.37
+22,Querétaro,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,92067.0,4.37,9.95,3.88
+22,Querétaro,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,263499.0,12.51,28.48,11.1
+22,Querétaro,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,232193.0,11.03,25.09,9.78
+22,Querétaro,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,406453.0,19.3,43.93,17.12
+22,Querétaro,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,300752.0,14.28,32.5,12.67
+22,Querétaro,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,245102.0,11.64,26.49,10.33
+22,Querétaro,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,257254.0,12.22,27.8,10.84
+22,Querétaro,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,261191.0,12.4,28.23,11.0
+22,Querétaro,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,462870.0,21.98,50.02,19.5
+22,Querétaro,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,660302.0,31.36,71.36,27.82
+22,Querétaro,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,471213.0,22.38,50.92,19.85
+22,Querétaro,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,191681.0,9.1,20.72,8.07
+22,Querétaro,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,67924.0,3.23,7.34,2.86
+22,Querétaro,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,104022.0,4.94,11.24,4.38
+22,Querétaro,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,260739.0,12.38,28.18,10.98
+22,Querétaro,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,53484.0,2.54,5.78,2.25
+22,Querétaro,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,439183.0,20.86,47.46,18.5
+22,Querétaro,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,8710.0,0.41,0.94,0.37
+22,Querétaro,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,391557.0,33.17,0.0,16.49
+22,Querétaro,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,231201.0,19.59,0.0,9.74
+22,Querétaro,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,49267.0,4.17,0.0,2.08
+22,Querétaro,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,65467.0,5.55,0.0,2.76
+22,Querétaro,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,121887.0,10.33,0.0,5.13
+22,Querétaro,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,37565.0,3.18,0.0,1.58
+22,Querétaro,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,207607.0,17.59,0.0,8.75
+22,Querétaro,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,187428.0,15.88,0.0,7.9
+22,Querétaro,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,69202.0,5.86,0.0,2.92
+22,Querétaro,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,35310.0,2.99,0.0,1.49
+22,Querétaro,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,682971.0,32.43,73.81,28.77
+22,Querétaro,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,346655.0,16.46,37.46,14.6
+22,Querétaro,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,548196.0,26.03,59.24,23.09
+22,Querétaro,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,239540.0,11.38,25.89,10.09
+22,Querétaro,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,870165.0,41.32,94.04,36.66
+22,Querétaro,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,274134.0,13.02,29.63,11.55
+22,Querétaro,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,205125.0,9.74,22.17,8.64
+22,Querétaro,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,183133.0,8.7,19.79,7.71
+22,Querétaro,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+23,Quintana Roo,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,696284.0,42.6,100.0,39.22
+23,Quintana Roo,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,98846.0,6.05,14.2,5.57
+23,Quintana Roo,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,58391.0,3.57,8.39,3.29
+23,Quintana Roo,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,46278.0,2.83,6.65,2.61
+23,Quintana Roo,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,156414.0,9.57,22.46,8.81
+23,Quintana Roo,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,83406.0,5.1,11.98,4.7
+23,Quintana Roo,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,272540.0,16.67,39.14,15.35
+23,Quintana Roo,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,114289.0,6.99,16.41,6.44
+23,Quintana Roo,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,132888.0,8.13,19.09,7.49
+23,Quintana Roo,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,83091.0,5.08,11.93,4.68
+23,Quintana Roo,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,131315.0,8.03,18.86,7.4
+23,Quintana Roo,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,338969.0,20.74,48.68,19.09
+23,Quintana Roo,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,522142.0,31.95,74.99,29.41
+23,Quintana Roo,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,365325.0,22.35,52.47,20.58
+23,Quintana Roo,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,114563.0,7.01,16.45,6.45
+23,Quintana Roo,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,28047.0,1.72,4.03,1.58
+23,Quintana Roo,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,52943.0,3.24,7.6,2.98
+23,Quintana Roo,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,118916.0,7.28,17.08,6.7
+23,Quintana Roo,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,26818.0,1.64,3.85,1.51
+23,Quintana Roo,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,194215.0,11.88,27.89,10.94
+23,Quintana Roo,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,8507.0,0.52,1.22,0.48
+23,Quintana Roo,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,434802.0,46.34,0.0,24.49
+23,Quintana Roo,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,126844.0,13.52,0.0,7.15
+23,Quintana Roo,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,30767.0,3.28,0.0,1.73
+23,Quintana Roo,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,47517.0,5.06,0.0,2.68
+23,Quintana Roo,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,111994.0,11.94,0.0,6.31
+23,Quintana Roo,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,10280.0,1.1,0.0,0.58
+23,Quintana Roo,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,158557.0,16.9,0.0,8.93
+23,Quintana Roo,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,160035.0,17.06,0.0,9.01
+23,Quintana Roo,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,42575.0,4.54,0.0,2.4
+23,Quintana Roo,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,15539.0,1.66,0.0,0.88
+23,Quintana Roo,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,540874.0,33.09,77.68,30.47
+23,Quintana Roo,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,234153.0,14.33,33.63,13.19
+23,Quintana Roo,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,363695.0,22.25,52.23,20.49
+23,Quintana Roo,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,124219.0,7.6,17.84,7.0
+23,Quintana Roo,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,675563.0,41.33,97.02,38.05
+23,Quintana Roo,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,142777.0,8.74,20.51,8.04
+23,Quintana Roo,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,68688.0,4.2,9.86,3.87
+23,Quintana Roo,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,96879.0,5.93,13.91,5.46
+23,Quintana Roo,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+24,San Luis Potosí,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,782466.0,35.01,100.0,29.42
+24,San Luis Potosí,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,107461.0,4.81,13.73,4.04
+24,San Luis Potosí,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,141953.0,6.35,18.14,5.34
+24,San Luis Potosí,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,49283.0,2.21,6.3,1.85
+24,San Luis Potosí,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,233308.0,10.44,29.82,8.77
+24,San Luis Potosí,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,156986.0,7.02,20.06,5.9
+24,San Luis Potosí,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,289617.0,12.96,37.01,10.89
+24,San Luis Potosí,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,179243.0,8.02,22.91,6.74
+24,San Luis Potosí,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,116271.0,5.2,14.86,4.37
+24,San Luis Potosí,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,137375.0,6.15,17.56,5.17
+24,San Luis Potosí,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,174669.0,7.82,22.32,6.57
+24,San Luis Potosí,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,318169.0,14.24,40.66,11.96
+24,San Luis Potosí,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,630928.0,28.23,80.63,23.72
+24,San Luis Potosí,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,353318.0,15.81,45.15,13.28
+24,San Luis Potosí,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,165859.0,7.42,21.2,6.24
+24,San Luis Potosí,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,36673.0,1.64,4.69,1.38
+24,San Luis Potosí,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,48139.0,2.15,6.15,1.81
+24,San Luis Potosí,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,154000.0,6.89,19.68,5.79
+24,San Luis Potosí,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,44679.0,2.0,5.71,1.68
+24,San Luis Potosí,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,307844.0,13.77,39.34,11.57
+24,San Luis Potosí,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,2394.0,0.11,0.31,0.09
+24,San Luis Potosí,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,409783.0,28.21,0.0,15.41
+24,San Luis Potosí,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,324084.0,22.31,0.0,12.19
+24,San Luis Potosí,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,74127.0,5.1,0.0,2.79
+24,San Luis Potosí,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,84951.0,5.85,0.0,3.19
+24,San Luis Potosí,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,134003.0,9.23,0.0,5.04
+24,San Luis Potosí,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,82619.0,5.69,0.0,3.11
+24,San Luis Potosí,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,312010.0,21.48,0.0,11.73
+24,San Luis Potosí,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,127845.0,8.8,0.0,4.81
+24,San Luis Potosí,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,185330.0,12.76,0.0,6.97
+24,San Luis Potosí,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,37616.0,2.59,0.0,1.41
+24,San Luis Potosí,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,586147.0,26.23,74.91,22.04
+24,San Luis Potosí,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,185911.0,8.32,23.76,6.99
+24,San Luis Potosí,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,478850.0,21.43,61.2,18.0
+24,San Luis Potosí,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,223695.0,10.01,28.59,8.41
+24,San Luis Potosí,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,706350.0,31.61,90.27,26.56
+24,San Luis Potosí,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,293097.0,13.11,37.46,11.02
+24,San Luis Potosí,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,215555.0,9.65,27.55,8.1
+24,San Luis Potosí,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,177761.0,7.95,22.72,6.68
+24,San Luis Potosí,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,2057.0,0.09,0.26,0.08
+25,Sinaloa,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,962117.0,37.09,100.0,32.89
+25,Sinaloa,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,106178.0,4.09,11.04,3.63
+25,Sinaloa,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,115972.0,4.47,12.05,3.96
+25,Sinaloa,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,40827.0,1.57,4.24,1.4
+25,Sinaloa,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,265322.0,10.23,27.58,9.07
+25,Sinaloa,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,125828.0,4.85,13.08,4.3
+25,Sinaloa,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,321478.0,12.39,33.41,10.99
+25,Sinaloa,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,150716.0,5.81,15.67,5.15
+25,Sinaloa,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,168464.0,6.49,17.51,5.76
+25,Sinaloa,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,146102.0,5.63,15.19,4.99
+25,Sinaloa,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,151767.0,5.85,15.77,5.19
+25,Sinaloa,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,437191.0,16.85,45.44,14.94
+25,Sinaloa,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,727481.0,28.05,75.61,24.87
+25,Sinaloa,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,454298.0,17.51,47.22,15.53
+25,Sinaloa,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,184069.0,7.1,19.13,6.29
+25,Sinaloa,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,41350.0,1.59,4.3,1.41
+25,Sinaloa,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,66492.0,2.56,6.91,2.27
+25,Sinaloa,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,161906.0,6.24,16.83,5.53
+25,Sinaloa,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,20602.0,0.79,2.14,0.7
+25,Sinaloa,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,406619.0,15.68,42.26,13.9
+25,Sinaloa,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,1444.0,0.06,0.15,0.05
+25,Sinaloa,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,584757.0,35.83,0.0,19.99
+25,Sinaloa,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,277423.0,17.0,0.0,9.48
+25,Sinaloa,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,108214.0,6.63,0.0,3.7
+25,Sinaloa,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,46214.0,2.83,0.0,1.58
+25,Sinaloa,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,65453.0,4.01,0.0,2.24
+25,Sinaloa,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,37080.0,2.27,0.0,1.27
+25,Sinaloa,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,381541.0,23.38,0.0,13.04
+25,Sinaloa,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,211057.0,12.93,0.0,7.21
+25,Sinaloa,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,85185.0,5.22,0.0,2.91
+25,Sinaloa,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,40122.0,2.46,0.0,1.37
+25,Sinaloa,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,688379.0,26.54,71.55,23.53
+25,Sinaloa,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,264516.0,10.2,27.49,9.04
+25,Sinaloa,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,469460.0,18.1,48.79,16.05
+25,Sinaloa,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,172827.0,6.66,17.96,5.91
+25,Sinaloa,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,879014.0,33.89,91.36,30.05
+25,Sinaloa,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,272765.0,10.52,28.35,9.32
+25,Sinaloa,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,131926.0,5.09,13.71,4.51
+25,Sinaloa,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,134459.0,5.18,13.98,4.6
+25,Sinaloa,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+26,Sonora,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1066922.0,42.34,100.0,37.6
+26,Sonora,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,165680.0,6.57,15.53,5.84
+26,Sonora,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,192737.0,7.65,18.06,6.79
+26,Sonora,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,106761.0,4.24,10.01,3.76
+26,Sonora,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,311967.0,12.38,29.24,10.99
+26,Sonora,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,202783.0,8.05,19.01,7.15
+26,Sonora,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,433001.0,17.18,40.58,15.26
+26,Sonora,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,227274.0,9.02,21.3,8.01
+26,Sonora,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,234142.0,9.29,21.95,8.25
+26,Sonora,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,240025.0,9.52,22.5,8.46
+26,Sonora,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,211045.0,8.37,19.78,7.44
+26,Sonora,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,468057.0,18.57,43.87,16.49
+26,Sonora,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,814562.0,32.32,76.35,28.7
+26,Sonora,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,534823.0,21.22,50.13,18.85
+26,Sonora,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,269635.0,10.7,25.27,9.5
+26,Sonora,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,52669.0,2.09,4.94,1.86
+26,Sonora,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,109317.0,4.34,10.25,3.85
+26,Sonora,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,218517.0,8.67,20.48,7.7
+26,Sonora,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,52782.0,2.09,4.95,1.86
+26,Sonora,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,483600.0,19.19,45.33,17.04
+26,Sonora,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,6169.0,0.24,0.58,0.22
+26,Sonora,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,504616.0,34.73,0.0,17.78
+26,Sonora,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,248466.0,17.1,0.0,8.76
+26,Sonora,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,61707.0,4.25,0.0,2.17
+26,Sonora,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,52176.0,3.59,0.0,1.84
+26,Sonora,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,66677.0,4.59,0.0,2.35
+26,Sonora,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,8727.0,0.6,0.0,0.31
+26,Sonora,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,385333.0,26.52,0.0,13.58
+26,Sonora,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,244506.0,16.83,0.0,8.62
+26,Sonora,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,64185.0,4.42,0.0,2.26
+26,Sonora,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,21339.0,1.47,0.0,0.75
+26,Sonora,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,867712.0,34.43,81.33,30.58
+26,Sonora,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,433618.0,17.21,40.64,15.28
+26,Sonora,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,667939.0,26.51,62.6,23.54
+26,Sonora,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,220859.0,8.76,20.7,7.78
+26,Sonora,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,965139.0,38.3,90.46,34.01
+26,Sonora,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,379707.0,15.07,35.59,13.38
+26,Sonora,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,212122.0,8.42,19.88,7.47
+26,Sonora,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,219028.0,8.69,20.53,7.72
+26,Sonora,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,1789.0,0.07,0.17,0.06
+27,Tabasco,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,672915.0,33.56,100.0,28.39
+27,Tabasco,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,75448.0,3.76,11.21,3.18
+27,Tabasco,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,58699.0,2.93,8.72,2.48
+27,Tabasco,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,48394.0,2.41,7.19,2.04
+27,Tabasco,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,229202.0,11.43,34.06,9.67
+27,Tabasco,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,99333.0,4.95,14.76,4.19
+27,Tabasco,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,204527.0,10.2,30.39,8.63
+27,Tabasco,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,101702.0,5.07,15.11,4.29
+27,Tabasco,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,110416.0,5.51,16.41,4.66
+27,Tabasco,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,106691.0,5.32,15.86,4.5
+27,Tabasco,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,156818.0,7.82,23.3,6.62
+27,Tabasco,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,311252.0,15.52,46.25,13.13
+27,Tabasco,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,495308.0,24.7,73.61,20.9
+27,Tabasco,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,326011.0,16.26,48.45,13.75
+27,Tabasco,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,139879.0,6.98,20.79,5.9
+27,Tabasco,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,17598.0,0.88,2.62,0.74
+27,Tabasco,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,37477.0,1.87,5.57,1.58
+27,Tabasco,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,162120.0,8.08,24.09,6.84
+27,Tabasco,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,23325.0,1.16,3.47,0.98
+27,Tabasco,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,237443.0,11.84,35.29,10.02
+27,Tabasco,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,7312.0,0.36,1.09,0.31
+27,Tabasco,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,278442.0,20.9,0.0,11.75
+27,Tabasco,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,298974.0,22.44,0.0,12.61
+27,Tabasco,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,90702.0,6.81,0.0,3.83
+27,Tabasco,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,45572.0,3.42,0.0,1.92
+27,Tabasco,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,118973.0,8.93,0.0,5.02
+27,Tabasco,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,29964.0,2.25,0.0,1.26
+27,Tabasco,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,342673.0,25.72,0.0,14.46
+27,Tabasco,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,165211.0,12.4,0.0,6.97
+27,Tabasco,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,151612.0,11.38,0.0,6.4
+27,Tabasco,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,16780.0,1.26,0.0,0.71
+27,Tabasco,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,540045.0,26.93,80.25,22.79
+27,Tabasco,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,182527.0,9.1,27.12,7.7
+27,Tabasco,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,496580.0,24.76,73.8,20.95
+27,Tabasco,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,165327.0,8.24,24.57,6.98
+27,Tabasco,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,638534.0,31.84,94.89,26.94
+27,Tabasco,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,127303.0,6.35,18.92,5.37
+27,Tabasco,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,154164.0,7.69,22.91,6.5
+27,Tabasco,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,89253.0,4.45,13.26,3.77
+27,Tabasco,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+28,Tamaulipas,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,1088672.0,37.45,100.0,32.8
+28,Tamaulipas,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,150133.0,5.16,13.79,4.52
+28,Tamaulipas,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,110606.0,3.8,10.16,3.33
+28,Tamaulipas,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,67157.0,2.31,6.17,2.02
+28,Tamaulipas,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,349301.0,12.02,32.09,10.52
+28,Tamaulipas,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,152504.0,5.25,14.01,4.6
+28,Tamaulipas,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,377293.0,12.98,34.66,11.37
+28,Tamaulipas,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,196434.0,6.76,18.04,5.92
+28,Tamaulipas,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,147023.0,5.06,13.5,4.43
+28,Tamaulipas,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,136684.0,4.7,12.56,4.12
+28,Tamaulipas,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,194607.0,6.69,17.88,5.86
+28,Tamaulipas,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,475300.0,16.35,43.66,14.32
+28,Tamaulipas,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,784628.0,26.99,72.07,23.64
+28,Tamaulipas,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,551906.0,18.99,50.7,16.63
+28,Tamaulipas,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,277951.0,9.56,25.53,8.38
+28,Tamaulipas,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,57009.0,1.96,5.24,1.72
+28,Tamaulipas,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,63927.0,2.2,5.87,1.93
+28,Tamaulipas,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,164871.0,5.67,15.14,4.97
+28,Tamaulipas,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,30675.0,1.06,2.82,0.92
+28,Tamaulipas,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,390476.0,13.43,35.87,11.77
+28,Tamaulipas,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,14827.0,0.51,1.36,0.45
+28,Tamaulipas,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,794712.0,43.7,0.0,23.95
+28,Tamaulipas,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,353743.0,19.45,0.0,10.66
+28,Tamaulipas,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,73443.0,4.04,0.0,2.21
+28,Tamaulipas,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,40978.0,2.25,0.0,1.23
+28,Tamaulipas,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,38338.0,2.11,0.0,1.16
+28,Tamaulipas,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,52700.0,2.9,0.0,1.59
+28,Tamaulipas,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,323478.0,17.79,0.0,9.75
+28,Tamaulipas,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,208051.0,11.44,0.0,6.27
+28,Tamaulipas,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,129138.0,7.1,0.0,3.89
+28,Tamaulipas,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,25225.0,1.39,0.0,0.76
+28,Tamaulipas,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,767611.0,26.41,70.51,23.13
+28,Tamaulipas,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,270015.0,9.29,24.8,8.14
+28,Tamaulipas,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,585721.0,20.15,53.8,17.65
+28,Tamaulipas,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,226336.0,7.79,20.79,6.82
+28,Tamaulipas,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,948079.0,32.61,87.09,28.57
+28,Tamaulipas,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,393044.0,13.52,36.1,11.84
+28,Tamaulipas,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,201349.0,6.93,18.49,6.07
+28,Tamaulipas,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,159056.0,5.47,14.61,4.79
+28,Tamaulipas,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+29,Tlaxcala,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,344831.0,29.46,100.0,25.09
+29,Tlaxcala,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,54120.0,4.62,15.69,3.94
+29,Tlaxcala,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,63347.0,5.41,18.37,4.61
+29,Tlaxcala,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,36368.0,3.11,10.55,2.65
+29,Tlaxcala,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,90403.0,7.72,26.22,6.58
+29,Tlaxcala,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,75817.0,6.48,21.99,5.52
+29,Tlaxcala,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,82434.0,7.04,23.91,6.0
+29,Tlaxcala,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,64234.0,5.49,18.63,4.67
+29,Tlaxcala,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,36867.0,3.15,10.69,2.68
+29,Tlaxcala,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,40081.0,3.42,11.62,2.92
+29,Tlaxcala,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,85680.0,7.32,24.85,6.23
+29,Tlaxcala,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,145909.0,12.46,42.31,10.62
+29,Tlaxcala,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,263459.0,22.5,76.4,19.17
+29,Tlaxcala,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,175810.0,15.02,50.98,12.79
+29,Tlaxcala,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,68623.0,5.86,19.9,4.99
+29,Tlaxcala,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,9762.0,0.83,2.83,0.71
+29,Tlaxcala,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,30927.0,2.64,8.97,2.25
+29,Tlaxcala,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,70957.0,6.06,20.58,5.16
+29,Tlaxcala,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,15052.0,1.29,4.37,1.1
+29,Tlaxcala,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,133451.0,11.4,38.7,9.71
+29,Tlaxcala,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,1432.0,0.12,0.42,0.1
+29,Tlaxcala,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,167159.0,20.24,0.0,12.16
+29,Tlaxcala,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,207452.0,25.12,0.0,15.09
+29,Tlaxcala,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,50123.0,6.07,0.0,3.65
+29,Tlaxcala,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,93052.0,11.27,0.0,6.77
+29,Tlaxcala,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,101667.0,12.31,0.0,7.4
+29,Tlaxcala,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,18172.0,2.2,0.0,1.32
+29,Tlaxcala,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,149731.0,18.13,0.0,10.89
+29,Tlaxcala,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,101523.0,12.29,0.0,7.39
+29,Tlaxcala,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,64318.0,7.79,0.0,4.68
+29,Tlaxcala,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,8658.0,1.05,0.0,0.63
+29,Tlaxcala,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,266174.0,22.74,77.19,19.37
+29,Tlaxcala,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,94932.0,8.11,27.53,6.91
+29,Tlaxcala,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,203294.0,17.37,58.95,14.79
+29,Tlaxcala,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,98165.0,8.39,28.47,7.14
+29,Tlaxcala,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,323817.0,27.66,93.91,23.56
+29,Tlaxcala,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,100042.0,8.55,29.01,7.28
+29,Tlaxcala,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,83502.0,7.13,24.22,6.08
+29,Tlaxcala,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,57110.0,4.88,16.56,4.16
+29,Tlaxcala,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+30,Veracruz de Ignacio de la Llave,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,2079317.0,33.64,100.0,27.5
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,332516.0,5.38,15.99,4.4
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,225269.0,3.64,10.83,2.98
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,153227.0,2.48,7.37,2.03
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,669159.0,10.83,32.18,8.85
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,388904.0,6.29,18.7,5.14
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,649430.0,10.51,31.23,8.59
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,402553.0,6.51,19.36,5.32
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,311233.0,5.03,14.97,4.12
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,297605.0,4.81,14.31,3.94
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,525753.0,8.51,25.28,6.95
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,940791.0,15.22,45.25,12.44
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,1591774.0,25.75,76.55,21.05
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,1113568.0,18.01,53.55,14.73
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,474742.0,7.68,22.83,6.28
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,83067.0,1.34,3.99,1.1
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,172869.0,2.8,8.31,2.29
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,468863.0,7.58,22.55,6.2
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,63113.0,1.02,3.04,0.83
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,367086.0,5.94,17.65,4.85
+30,Veracruz de Ignacio de la Llave,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,38383.0,0.62,1.85,0.51
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,1505908.0,36.71,0.0,19.92
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,666763.0,16.25,0.0,8.82
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,241319.0,5.88,0.0,3.19
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,172332.0,4.2,0.0,2.28
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,346112.0,8.44,0.0,4.58
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,110139.0,2.68,0.0,1.46
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,825196.0,20.12,0.0,10.91
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,379906.0,9.26,0.0,5.02
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,441214.0,10.76,0.0,5.84
+30,Veracruz de Ignacio de la Llave,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,60680.0,1.48,0.0,0.8
+30,Veracruz de Ignacio de la Llave,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,1477521.0,23.9,71.06,19.54
+30,Veracruz de Ignacio de la Llave,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,542685.0,8.78,26.1,7.18
+30,Veracruz de Ignacio de la Llave,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,996123.0,16.11,47.91,13.17
+30,Veracruz de Ignacio de la Llave,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,354167.0,5.73,17.03,4.68
+30,Veracruz de Ignacio de la Llave,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,1911122.0,30.92,91.91,25.28
+30,Veracruz de Ignacio de la Llave,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,386209.0,6.25,18.57,5.11
+30,Veracruz de Ignacio de la Llave,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,358542.0,5.8,17.24,4.74
+30,Veracruz de Ignacio de la Llave,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,195630.0,3.16,9.41,2.59
+30,Veracruz de Ignacio de la Llave,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+31,Yucatán,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,796213.0,41.99,100.0,35.39
+31,Yucatán,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,155229.0,8.19,19.5,6.9
+31,Yucatán,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,142027.0,7.49,17.84,6.31
+31,Yucatán,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,80114.0,4.22,10.06,3.56
+31,Yucatán,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,214832.0,11.33,26.98,9.55
+31,Yucatán,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,154983.0,8.17,19.47,6.89
+31,Yucatán,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,365184.0,19.26,45.87,16.23
+31,Yucatán,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,200363.0,10.57,25.16,8.91
+31,Yucatán,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,155903.0,8.22,19.58,6.93
+31,Yucatán,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,151319.0,7.98,19.0,6.73
+31,Yucatán,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,171816.0,9.06,21.58,7.64
+31,Yucatán,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,385537.0,20.33,48.42,17.14
+31,Yucatán,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,571653.0,30.14,71.8,25.41
+31,Yucatán,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,412599.0,21.76,51.82,18.34
+31,Yucatán,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,131652.0,6.94,16.53,5.85
+31,Yucatán,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,56391.0,2.97,7.08,2.51
+31,Yucatán,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,73284.0,3.86,9.2,3.26
+31,Yucatán,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,189448.0,9.99,23.79,8.42
+31,Yucatán,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,34928.0,1.84,4.39,1.55
+31,Yucatán,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,352241.0,18.57,44.24,15.66
+31,Yucatán,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,5187.0,0.27,0.65,0.23
+31,Yucatán,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,298198.0,27.1,0.0,13.25
+31,Yucatán,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,250078.0,22.73,0.0,11.12
+31,Yucatán,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,48307.0,4.39,0.0,2.15
+31,Yucatán,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,42131.0,3.83,0.0,1.87
+31,Yucatán,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,76153.0,6.92,0.0,3.38
+31,Yucatán,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,23033.0,2.09,0.0,1.02
+31,Yucatán,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,294406.0,26.76,0.0,13.09
+31,Yucatán,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,127609.0,11.6,0.0,5.67
+31,Yucatán,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,74116.0,6.74,0.0,3.29
+31,Yucatán,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,20265.0,1.84,0.0,0.9
+31,Yucatán,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,473716.0,24.98,59.5,21.06
+31,Yucatán,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,225914.0,11.91,28.37,10.04
+31,Yucatán,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,393819.0,20.77,49.46,17.51
+31,Yucatán,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,180536.0,9.52,22.67,8.02
+31,Yucatán,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,697463.0,36.78,87.6,31.0
+31,Yucatán,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,288277.0,15.2,36.21,12.81
+31,Yucatán,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,150306.0,7.93,18.88,6.68
+31,Yucatán,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,123780.0,6.53,15.55,5.5
+31,Yucatán,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0
+32,Zacatecas,overall_adoption,P7_21,Compradores por internet (últimos 12 meses),ALL,ALL,4691,434691.0,32.55,100.0,27.96
+32,Zacatecas,product_category_bought_online,P7_24_1,Libros (incluye libros electrónicos),09,0951,4653,65359.0,4.89,15.04,4.2
+32,Zacatecas,product_category_bought_online,P7_24_2,Música y videos,09,0942,5121,75734.0,5.67,17.42,4.87
+32,Zacatecas,product_category_bought_online,P7_24_3,"Computadoras, laptops o tablets",08,0813,4662,33936.0,2.54,7.81,2.18
+32,Zacatecas,product_category_bought_online,P7_24_4,Celulares o accesorios,08,0811,4662,149339.0,11.18,34.36,9.61
+32,Zacatecas,product_category_bought_online,P7_24_5,Programas y/o aplicaciones (software),09,0942,5112,81834.0,6.13,18.83,5.26
+32,Zacatecas,product_category_bought_online,P7_24_6,Alimentos y bebidas,01,0119,4611,92810.0,6.95,21.35,5.97
+32,Zacatecas,product_category_bought_online,P7_24_7,Entradas o reservaciones de eventos de entretenimiento,09,0942,7111,69283.0,5.19,15.94,4.46
+32,Zacatecas,product_category_bought_online,P7_24_8,"Productos de viaje (boletos, alquiler de autos)",07,0733,5615,60740.0,4.55,13.97,3.91
+32,Zacatecas,product_category_bought_online,P7_24_9,"Servicios de alojamiento y hospedaje (Airbnb, Booking)",11,1120,7211,62681.0,4.69,14.42,4.03
+32,Zacatecas,product_category_bought_online,P7_24_10,Aparatos electrónicos,05,0531,4662,119076.0,8.92,27.39,7.66
+32,Zacatecas,product_category_bought_online,P7_24_11,"Productos de higiene personal, belleza y cosméticos",13,1311,4641,213116.0,15.96,49.03,13.71
+32,Zacatecas,product_category_bought_online,P7_24_12,"Artículos de uso personal, ropa y accesorios",03,0312,4632,311770.0,23.35,71.72,20.06
+32,Zacatecas,product_category_bought_online,P7_24_13,Artículos para el hogar,05,0511,4661,216712.0,16.23,49.85,13.94
+32,Zacatecas,product_category_bought_online,P7_24_14,Vehículos o refacciones,07,0721,4682,114314.0,8.56,26.3,7.35
+32,Zacatecas,product_category_bought_online,P7_24_15,"Productos financieros (acciones, seguros, planes)",12,1211,5221,16188.0,1.21,3.72,1.04
+32,Zacatecas,product_category_bought_online,P7_24_16,Consolas de videojuegos y juegos,09,0921,4652,49644.0,3.72,11.42,3.19
+32,Zacatecas,product_category_bought_online,P7_24_17,"Artículos de salud (medicinas, ortopedia)",06,0611,4641,78931.0,5.91,18.16,5.08
+32,Zacatecas,product_category_bought_online,P7_24_18,"Equipo fotográfico, telecomunicaciones o audio/video",08,0814,4662,17334.0,1.3,3.99,1.12
+32,Zacatecas,product_category_bought_online,P7_24_19,"Transporte por plataforma (Uber, DiDi, Cabify)",07,0732,4853,102209.0,7.65,23.51,6.57
+32,Zacatecas,product_category_bought_online,P7_24_20,Otro producto o servicio en línea,13,1390,4691,2112.0,0.16,0.49,0.14
+32,Zacatecas,ecommerce_barrier,P7_22_1,Prefiere realizar la compra en persona,ALL,ALL,4691,266054.0,29.54,0.0,17.11
+32,Zacatecas,ecommerce_barrier,P7_22_2,No le interesa o no lo necesita,ALL,ALL,4691,220654.0,24.5,0.0,14.19
+32,Zacatecas,ecommerce_barrier,P7_22_3,Falta de recursos económicos,ALL,ALL,4691,75536.0,8.39,0.0,4.86
+32,Zacatecas,ecommerce_barrier,P7_22_4,Desconfía de la calidad del producto,ALL,ALL,4691,26468.0,2.94,0.0,1.7
+32,Zacatecas,ecommerce_barrier,P7_22_5,Desconfía de la seguridad del proceso/pago,ALL,ALL,4691,37686.0,4.18,0.0,2.42
+32,Zacatecas,ecommerce_barrier,P7_22_6,No cuenta con tarjeta o servicio financiero,ALL,ALL,4691,18337.0,2.04,0.0,1.18
+32,Zacatecas,ecommerce_barrier,P7_22_7,No sabe cómo hacerlo,ALL,ALL,4691,217053.0,24.1,0.0,13.96
+32,Zacatecas,ecommerce_barrier,P7_22_8,No le permiten realizarlo,ALL,ALL,4691,90759.0,10.08,0.0,5.84
+32,Zacatecas,ecommerce_barrier,P7_22_9,Considera no tener edad suficiente,ALL,ALL,4691,64615.0,7.17,0.0,4.16
+32,Zacatecas,ecommerce_barrier,P7_22_10,Otra razón,ALL,ALL,4691,40444.0,4.49,0.0,2.6
+32,Zacatecas,online_payment_method,P7_32_1,Tarjeta de débito,ALL,ALL,5221,289058.0,21.64,66.5,18.59
+32,Zacatecas,online_payment_method,P7_32_2,Tarjeta de crédito,ALL,ALL,5221,110364.0,8.26,25.39,7.1
+32,Zacatecas,online_payment_method,P7_32_3,Transferencias bancarias,ALL,ALL,5221,190218.0,14.24,43.76,12.24
+32,Zacatecas,online_payment_method,P7_32_4,PayPal / Mercado Pago / medios electrónicos,ALL,ALL,5221,96547.0,7.23,22.21,6.21
+32,Zacatecas,online_delivery_channel,P7_25_1,Servicio de paquetería / mensajería,ALL,ALL,4921,403862.0,30.24,92.91,25.98
+32,Zacatecas,online_delivery_channel,P7_25_2,Entrega directa del vendedor,ALL,ALL,4921,121058.0,9.06,27.85,7.79
+32,Zacatecas,online_delivery_channel,P7_25_3,Recolección en punto de venta,ALL,ALL,4921,97662.0,7.31,22.47,6.28
+32,Zacatecas,online_delivery_channel,P7_25_4,Entrega en línea / descarga digital,ALL,ALL,4921,88853.0,6.65,20.44,5.72
+32,Zacatecas,online_delivery_channel,P7_25_5,Otro medio de entrega,ALL,ALL,4921,0.0,0.0,0.0,0.0

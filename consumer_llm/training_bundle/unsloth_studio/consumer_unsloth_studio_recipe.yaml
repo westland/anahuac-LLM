@@ -1,0 +1,71 @@
+# Unsloth Studio / Desktop Data Recipe Blueprint for `consumer-llm`
+# Mexican Market Intelligence (9 INEGI Datasets + pulse-mexico.com) + Ideation Frameworks (GIM/GGI 3e Preface + Ch. 1-6)
+recipe_name: "mexico_consumer_ideation_llm_bilingual_sft_recipe"
+version: "1.0"
+target_model: "Qwen/Qwen2.5-7B-Instruct"
+export_quantization: "Q8_0"
+
+sources:
+  pre_built_seed_units_csv: "./consumer_studio_seed_units.csv"
+  pre_curated_dataset_csv: "./consumer_curated_dataset.csv"
+  primary_train_jsonl: "../../dataset/consumer_llm_train_messages.jsonl"
+  primary_val_jsonl: "../../dataset/consumer_llm_val_messages.jsonl"
+  unified_sqlite_db: "../../../inegi_unified_dataset/inegi_mexico_market_master.db"
+  unified_inegi_pulse_profiles_csv: "../../../inegi_unified_dataset/exports/unsloth_studio_inegi_profiles.csv"
+  gim_ideation_chapters_1_to_6_pdfs:
+    - "../../../Global_Innovation_Management_3e.pdf (Preface + Chapters 1-6)"
+    - "../../../Gestion_Global_de_la_Innovacion_3e.pdf (Prefacio + Capítulos 1-6)"
+
+teacher_model:
+  provider: "openai_compatible"
+  base_url: "https://api.deepinfra.com/v1/openai"
+  model: "Qwen/Qwen2.5-72B-Instruct"
+  # Private local alternative on clawinc Dual-Titan Ollama:
+  # base_url: "http://100.77.93.2:11434/v1"
+  # model: "qwen3:32b"
+
+generation_stages:
+  - name: "industry_product_state_synthesis"
+    input_column: "text"
+    group_by: ["unit_type", "lang"]
+    categories:
+      - market_sizing_demand
+      - industry_supply_benchmark
+      - consumer_voice_opportunity
+      - cross_source_strategy
+      - regional_analysis
+      - calibration_bilingual
+    anti_leakage_rules:
+      - "Cite real datasets by name (ENIGH 2024, ENG 2025, DENUE 2026, CE 2024, EMEC, IMCP, ENDUTIH 2025, ENCO, INPC, pulse-mexico.com)"
+      - "Forbid meta-phrases like 'according to the provided dossier' or 'según el extracto'"
+      - "Include 2-turn coaching dialogues turning INEGI numbers + Reddit/Mercado Libre pains into entry strategies"
+
+curation_stage:
+  programmatic_filters:
+    min_assistant_words: 45
+    max_assistant_words: 950
+    near_duplicate_jaccard_threshold: 0.80
+    reject_meta_leakage: true
+  llm_as_a_judge:
+    model: "Qwen/Qwen2.5-72B-Instruct"
+    criteria: ["fidelity", "depth", "clarity"]
+    min_fidelity_score: 4.0
+    min_average_score: 4.0
+  split:
+    strategy: "stratified_by_lang_and_unit_type"
+    val_ratio: 0.06
+
+unsloth_training_defaults:
+  base_model: "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+  chat_template: "qwen-2.5"
+  train_on_responses_only: true
+  lora_r: 32
+  lora_alpha: 64
+  use_rslora: true
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  epochs: 3
+  learning_rate: 0.00015
+  batch_size: 2
+  gradient_accumulation_steps: 8
+  max_seq_length: 4096
+  gguf_export: ["Q8_0", "Q4_K_M"]
