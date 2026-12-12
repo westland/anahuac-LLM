@@ -76,7 +76,7 @@ def build_persona_layers(agent: Dict[str, Any]) -> Dict[str, Any]:
             "perception_model": "off",
         },
         "llm": {
-            "model": get_agent_chicago_model(agent["key"]),
+            "model": get_agent_chicago_model(agent["key"], voice_mode=True),
             "base_url": PUBLIC_LLM_GATEWAY_URL,
             "api_key": "anahuac-chicago-6agents-key",
             "headers": {
@@ -84,6 +84,7 @@ def build_persona_layers(agent: Dict[str, Any]) -> Dict[str, Any]:
             },
             "extra_body": {
                 "agent": agent["key"],
+                "max_tokens": 95,
             },
             "speculative_inference": False,
         },
@@ -94,7 +95,7 @@ def build_persona_layers(agent: Dict[str, Any]) -> Dict[str, Any]:
         },
         "conversational_flow": {
             "turn_detection_model": "sparrow-2",
-            "turn_taking_patience": "medium",
+            "turn_taking_patience": "low",
             "replica_interruptibility": "medium",
             "voice_isolation": "near",
             "idle_engagement": "off",
@@ -124,6 +125,8 @@ def patch_persona_fastsync(pid: str, agent: Dict[str, Any]) -> None:
         {"op": "replace", "path": "/layers/llm", "value": layers["llm"]},
         {"op": "replace", "path": "/layers/perception/perception_model", "value": "off"},
         {"op": "replace", "path": "/layers/tts/tts_emotion_control", "value": False},
+        {"op": "replace", "path": "/layers/conversational_flow/turn_taking_patience", "value": "low"},
+        {"op": "replace", "path": "/layers/conversational_flow/idle_engagement", "value": "off"},
     ]
     _tavus_req("PATCH", f"/personas/{pid}", patch_ops)
 
@@ -158,7 +161,7 @@ def provision_all(force_recreate: bool = False, update_existing: bool = False) -
                 if chk.get("persona_id"):
                     if update_existing:
                         patch_persona_fastsync(pid, agent)
-                        print(f"[PATCHED] {agent['name']}: persona_id={pid} -> model={get_agent_chicago_model(agent['key'])} | perception=off | tts_emotion=False | gw={PUBLIC_LLM_GATEWAY_URL}")
+                        print(f"[PATCHED] {agent['name']}: persona_id={pid} -> voice_model={get_agent_chicago_model(agent['key'], voice_mode=True)} | patience=low | perception=off | tts_emotion=False | gw={PUBLIC_LLM_GATEWAY_URL}")
                     else:
                         print(f"[OK] Reusing {agent['name']}: persona_id={pid} | replica={agent['replica_id']} ({agent['replica_stock_name']})")
                     agent["persona_id"] = pid

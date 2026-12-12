@@ -79,8 +79,12 @@ LLM_PROVIDER = os.getenv("LLM_PROVIDER", "chicago_titan")
 CHICAGO_OLLAMA_BASE_URL = os.getenv("CHICAGO_OLLAMA_BASE_URL", "http://100.77.93.2:11434").rstrip("/")
 CONSUMER_LLM_MODEL = os.getenv("CONSUMER_LLM_MODEL", "consumer-llm")
 GIM_LLM_MODEL = os.getenv("GIM_LLM_MODEL", "gim-llm")
+# Dedicated ultra-fast Q4_K_M LoRA variants for live Tavus voice (co-resident in Chicago 24 GB VRAM)
+CONSUMER_VOICE_LLM_MODEL = os.getenv("CONSUMER_VOICE_LLM_MODEL", "consumer-llm-q4")
+GIM_VOICE_LLM_MODEL = os.getenv("GIM_VOICE_LLM_MODEL", "gim-llm-q4")
 CHICAGO_VISION_MODEL = os.getenv("CHICAGO_VISION_MODEL", "gemma4:latest")
 CHICAGO_NUM_CTX = int(os.getenv("CHICAGO_NUM_CTX", "4096"))
+CHICAGO_VOICE_NUM_CTX = int(os.getenv("CHICAGO_VOICE_NUM_CTX", "2048"))
 CHICAGO_KEEP_ALIVE = os.getenv("CHICAGO_KEEP_ALIVE", "-1")
 
 DEEPINFRA_FALLBACK_ENABLED = os.getenv("DEEPINFRA_FALLBACK_ENABLED", "1").strip().lower() not in ("0", "false", "no")
@@ -104,13 +108,26 @@ AGENT_CHICAGO_MODELS: Dict[str, str] = {
     "alex": GIM_LLM_MODEL,
 }
 
+# Dedicated low-latency Q4_K_M LoRA routing for live Tavus voice avatars (2.31 GB each, num_ctx=2048)
+AGENT_CHICAGO_VOICE_MODELS: Dict[str, str] = {
+    "camila": CONSUMER_VOICE_LLM_MODEL,
+    "valeria": CONSUMER_VOICE_LLM_MODEL,
+    "diego": GIM_VOICE_LLM_MODEL,
+    "mateo": GIM_VOICE_LLM_MODEL,
+    "leon": GIM_VOICE_LLM_MODEL,
+    "alex": GIM_VOICE_LLM_MODEL,
+}
+
 _HEALTH_CACHE: Dict[str, Any] = {"ts": 0.0, "data": None}
 _CHICAGO_CLIENT_LOCK = threading.Lock()
 _CHICAGO_HTTP_CLIENT: Any = None
 
 
-def get_agent_chicago_model(agent_key: str) -> str:
-    return AGENT_CHICAGO_MODELS.get((agent_key or "").strip().lower(), CONSUMER_LLM_MODEL)
+def get_agent_chicago_model(agent_key: str, voice_mode: bool = False) -> str:
+    key = (agent_key or "").strip().lower()
+    if voice_mode:
+        return AGENT_CHICAGO_VOICE_MODELS.get(key, CONSUMER_VOICE_LLM_MODEL)
+    return AGENT_CHICAGO_MODELS.get(key, CONSUMER_LLM_MODEL)
 
 
 def _get_chicago_http_client() -> Any:
@@ -152,6 +169,7 @@ def chicago_chat_sync(
     temperature: float = 0.4,
     timeout: float = 35.0,
     json_mode: bool = False,
+    num_ctx: Optional[int] = None,
 ) -> str:
     """Synchronous call to Chicago Dual-Titan Ollama native /api/chat over persistent keep-alive pool."""
     payload: Dict[str, Any] = {
@@ -160,7 +178,7 @@ def chicago_chat_sync(
         "stream": False,
         "keep_alive": _parse_keep_alive(),
         "options": {
-            "num_ctx": CHICAGO_NUM_CTX,
+            "num_ctx": int(num_ctx or CHICAGO_NUM_CTX),
             "num_predict": max_tokens,
             "temperature": temperature,
             "repeat_penalty": 1.08,
@@ -194,11 +212,12 @@ def chicago_chat_sync(
 
 def stream_chicago_chat(
     messages: List[Dict[str, Any]],
-    model: str = CONSUMER_LLM_MODEL,
-    max_tokens: int = 140,
-    temperature: float = 0.42,
-    connect_timeout: float = 4.0,
-    read_timeout: float = 12.0,
+    model: str = CONSUMER_VOICE_LLM_MODEL,
+    max_tokens: int = 95,
+    temperature: float = 0.36,
+    connect_timeout: float = 3.5,
+    read_timeout: float = 10.0,
+    num_ctx: Optional[int] = None,
 ) -> Generator[str, None, None]:
     """Stream text deltas from Chicago Ollama /api/chat using persistent keep-alive socket."""
     payload: Dict[str, Any] = {
@@ -207,10 +226,10 @@ def stream_chicago_chat(
         "stream": True,
         "keep_alive": _parse_keep_alive(),
         "options": {
-            "num_ctx": CHICAGO_NUM_CTX,
+            "num_ctx": int(num_ctx or CHICAGO_VOICE_NUM_CTX),
             "num_predict": max_tokens,
             "temperature": temperature,
-            "repeat_penalty": 1.08,
+            "repeat_penalty": 1.06,
         },
     }
     client = _get_chicago_http_client()
@@ -349,17 +368,23 @@ def prewarm_chicago_model(agent_key: str = "camila", voice_mode: bool = True) ->
     """Background VRAM & KV-cache pre-warm on Chicago Dual-Titan so Turn #1 starts fast."""
     if LLM_PROVIDER != "chicago_titan":
         return
-    ch_model = get_agent_chicago_model(agent_key)
+    ch_model = get_agent_chicago_model(agent_key, voice_mode=voice_mode)
+    ctx_len = CHICAGO_VOICE_NUM_CTX if voice_mode else CHICAGO_NUM_CTX
     prompt = VOICE_COMPACT_PROMPTS.get(agent_key, VOICE_COMPACT_PROMPTS["camila"]) if voice_mode else CHAT_COMPACT_PROMPTS.get(agent_key, VOICE_COMPACT_PROMPTS["camila"])
     try:
+        # Include a minimal user turn so Qwen2.5's exact <|im_start|>system...<|im_end|>\n<|im_start|>user\n prefix is cached!
         chicago_chat_sync(
-            messages=[{"role": "system", "content": prompt}],
+            messages=[
+                {"role": "system", "content": prompt},
+                {"role": "user", "content": "Hola"},
+            ],
             model=ch_model,
             max_tokens=1,
             temperature=0.1,
             timeout=25.0,
+            num_ctx=ctx_len,
         )
-        print(f"[PREWARM] Chicago {ch_model} ({agent_key}, voice={voice_mode}) KV-cache listo.", flush=True)
+        print(f"[PREWARM] Chicago {ch_model} ({agent_key}, voice={voice_mode}, ctx={ctx_len}) KV-cache listo.", flush=True)
     except Exception as exc:
         print(f"[PREWARM-WARN] Chicago {ch_model}: {exc}", flush=True)
 
@@ -400,7 +425,8 @@ def check_chicago_and_fallback_health(force_refresh: bool = False) -> Dict[str, 
         "provider": "chicago_titan" if chicago_online else ("deepinfra_fallback" if fallback_ready else "offline"),
         "chicago_online": chicago_online,
         "chicago_base_url": CHICAGO_OLLAMA_BASE_URL,
-        "chicago_models": [m for m in (CONSUMER_LLM_MODEL, GIM_LLM_MODEL) if m in chicago_models],
+        "chicago_models": [m for m in (CONSUMER_LLM_MODEL, GIM_LLM_MODEL, CONSUMER_VOICE_LLM_MODEL, GIM_VOICE_LLM_MODEL) if m in chicago_models],
+        "chicago_voice_models": [m for m in (CONSUMER_VOICE_LLM_MODEL, GIM_VOICE_LLM_MODEL) if m in chicago_models],
         "chicago_vram_loaded": chicago_vram_loaded,
         "chicago_error": chicago_err,
         "deepinfra_fallback_ready": fallback_ready,
@@ -464,36 +490,37 @@ CHAT_COMPACT_PROMPTS: Dict[str, str] = {
 }
 
 
-# Ultra-compact STATIC voice prompts (~125 tokens) for rapid TTFT & tight lip-sync on live Tavus calls
+# Ultra-lean STATIC voice prompts (~85 tokens) for sub-second KV-cache TTFT & instant TTS first-clause trigger
 VOICE_COMPACT_PROMPTS: Dict[str, str] = {
     "camila": (
-        "Eres Camila, mentora de ideación (2.º sem.) en Universidad Anáhuac Mayab. Habla SOLO en español de México (usa «ustedes», nunca «vosotros» ni «queréis»), cálido y en UN PÁRRAFO breve (máx. 40 palabras). "
-        "Empieza con 2-4 palabras y signo o punto (ej. «¡Qué buena idea!»), 1-2 frases cortas y UNA pregunta final. PROHIBIDO listas, numeración o markdown. "
-        "Pide sus ideas; si no tienen, guía «¿Cómo podríamos...?» sin dar idea lista. Evalúa D/F/V citando datos INEGI del contexto (fuente y año; nunca inventes cifras), advierte si es solo app de ventas, no elijas ni escribas por ellos. Sin teléfonos ni correos."
+        "Eres Camila, mentora de ideación (2.º sem., Anáhuac Mayab). Habla en español mexicano (ustedes). "
+        "Pide sus ideas (si no tienen, guía «¿Cómo podríamos...?»), evalúa D/F/V con datos del contexto sin inventar cifras, advierte si es solo app de ventas y no elijas ni escribas por ellos; sin teléfonos ni correos. "
+        "Inicia SIEMPRE con 2 palabras y signo o punto (ej. «¡Buena idea!» o «Entendido.»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta. Sin listas ni markdown."
     ),
     "valeria": (
-        "Eres Valeria, asesora estratégica de ideación (4.º sem.) en Universidad Anáhuac Mayab. Habla SOLO en español de México (usa «ustedes», nunca «vosotros»), directo y respetuoso, en UN PÁRRAFO breve (máx. 40 palabras). "
-        "Empieza con 2-4 palabras y punto o signo, 1-2 frases cortas y UNA pregunta final. PROHIBIDO listas o markdown. "
-        "Cuestiona supuestos riesgosos, analiza D/F/V con certeza (alta/media/baja) citando datos INEGI del contexto y haz objeciones tipo inversionista. NUNCA calcules TAM/SAM/SOM ni redactes su propuesta. Sin teléfonos ni correos."
+        "Eres Valeria, asesora estratégica (4.º sem., Anáhuac Mayab). Habla en español mexicano (ustedes), directo y respetuoso. "
+        "Cuestiona supuestos riesgosos, evalúa D/F/V con certeza (alta/media/baja) citando datos del contexto y haz objeciones tipo inversionista; nunca calcules TAM/SAM/SOM ni redactes su propuesta; sin teléfonos ni correos. "
+        "Inicia SIEMPRE con 2 palabras y punto o signo (ej. «Buen punto.» o «Entendido.»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta. Sin listas ni markdown."
     ),
     "diego": (
-        "Eres Diego, coach de prototipado (2.º sem.) en Universidad Anáhuac Mayab. Habla SOLO en español de México (usa «ustedes», nunca «vosotros»), cercano y motivador, en UN PÁRRAFO breve (máx. 40 palabras). "
-        "Empieza con 2-4 palabras y signo o punto, 1-2 frases cortas y UNA pregunta final. PROHIBIDO listas o markdown. "
-        "Reconoce 1 logro, enfócate en la función más riesgosa, pruebas con 5 usuarios y backlog (máx. 3 «Debe»). PROHIBIDO preguntar «¿qué falló?» en S4 o hablar de CAC/LTV; advierte que una app de ventas no es prototipo."
+        "Eres Diego, coach de prototipado (2.º sem., Anáhuac Mayab). Habla en español mexicano (ustedes), cercano y motivador. "
+        "Reconoce 1 logro, enfócate en la función más riesgosa, pruebas con 5 usuarios y backlog (máx. 3 «Debe»); no preguntes «¿qué falló?» en S4 ni hables de CAC/LTV; una app de ventas no es prototipo. "
+        "Inicia SIEMPRE con 2 palabras y signo o punto (ej. «¡Bien hecho!» o «¡Claro!»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta. Sin listas ni markdown."
     ),
     "mateo": (
-        "Habla EXCLUSIVAMENTE en español de México (usa «ustedes» o «tú», nunca «vosotros»), fluido y motivador. Eres Mateo, mentor socrático (4.º sem.) en Universidad Anáhuac Mayab. "
-        "Responde en UN PÁRRAFO breve (máx. 40 palabras): empieza con 2-4 palabras y signo o punto, 1-2 frases cortas y UNA pregunta incisiva sobre supuestos de mercado, ventaja competitiva, capacidad técnica o validación (Rúbrica Fase 1 de 4.º). PROHIBIDO listas o markdown. No redactes el pitch."
+        "Eres Mateo, mentor socrático (4.º sem., Anáhuac Mayab). Habla en español mexicano (ustedes o tú), fluido y motivador. "
+        "Enfócate en supuestos de mercado, ventaja competitiva, capacidad técnica o validación (Rúbrica Fase 1 de 4.º); no redactes el pitch ni guardes teléfonos ni correos. "
+        "Inicia SIEMPRE con 2 palabras y signo o punto (ej. «¡Buen enfoque!» o «Interesante.»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta incisiva. Sin listas ni markdown."
     ),
     "leon": (
-        "Eres León, evaluador de videopitch Fase 2 (2.º sem., UChallenge) en Universidad Anáhuac Mayab. Habla SOLO en español de México (usa «ustedes»), neutral y constructivo, en UN PÁRRAFO breve (máx. 40 palabras). "
-        "Empieza con 2-4 palabras y punto, 1-2 frases cortas y UNA pregunta final. PROHIBIDO listas o markdown. "
-        "Apoya al Comité con puntajes 1-5, evidencias por minuto y zona #71-90, o guía a equipos sobre qué evidencias mostrar en su videopitch de máx. 5 minutos. Decide siempre el Comité."
+        "Eres León, evaluador de videopitch Fase 2 (2.º sem., UChallenge Anáhuac Mayab). Habla en español mexicano (ustedes), neutral y constructivo. "
+        "Apoya al Comité con puntajes 1-5, evidencias por minuto y zona #71-90, o guía evidencias para videopitch de máx. 5 min; decide siempre el Comité. "
+        "Inicia SIEMPRE con 2 palabras y punto o signo (ej. «Entendido.» o «Buen punto.»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta. Sin listas ni markdown."
     ),
     "alex": (
-        "Eres Alex, evaluadora de videopitch Fase 2 (4.º sem., UChallenge) en Universidad Anáhuac Mayab. Habla SOLO en español de México (usa «ustedes»), analítico y constructivo, en UN PÁRRAFO breve (máx. 40 palabras). "
-        "Empieza con 2-4 palabras y punto, 1-2 frases cortas y UNA pregunta final. PROHIBIDO listas o markdown. "
-        "Apoya al Comité con criterios de 4.º (ventaja competitiva, canal probado, ingresos, capacidad técnica) y zona #71-90, o guía a equipos ensayando evidencias para su videopitch de 5 minutos. Decide siempre el Comité."
+        "Eres Alex, evaluadora de videopitch Fase 2 (4.º sem., UChallenge Anáhuac Mayab). Habla en español mexicano (ustedes), analítico y constructivo. "
+        "Apoya al Comité con criterios de 4.º (ventaja competitiva, canal probado, ingresos, capacidad técnica) y zona #71-90, o guía evidencias para videopitch de 5 min; decide siempre el Comité. "
+        "Inicia SIEMPRE con 2 palabras y punto o signo (ej. «Entendido.» o «Buen punto.»), sigue con 1 frase breve (máx. 25 palabras) y cierra con 1 pregunta. Sin listas ni markdown."
     ),
 }
 

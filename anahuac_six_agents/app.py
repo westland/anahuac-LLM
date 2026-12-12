@@ -48,7 +48,9 @@ from agents_config import (
     BASE_DIR,
     CHAT_COMPACT_PROMPTS,
     CHICAGO_OLLAMA_BASE_URL,
+    CHICAGO_VOICE_NUM_CTX,
     CONSUMER_LLM_MODEL,
+    CONSUMER_VOICE_LLM_MODEL,
     COPYRIGHT_TEXT,
     DEEPINFRA_API_KEY,
     DEEPINFRA_BASE_URL,
@@ -57,6 +59,7 @@ from agents_config import (
     DEEPINFRA_FALLBACK_MODEL,
     DEEP_REASONING_MODEL,
     GIM_LLM_MODEL,
+    GIM_VOICE_LLM_MODEL,
     LIVE_CHAT_MODEL,
     LLM_PROVIDER,
     PUBLIC_LLM_GATEWAY_URL,
@@ -156,12 +159,36 @@ async def serve_robots():
 
 ACTIVE_ROOMS: Dict[str, Dict[str, Any]] = {}
 BATCH_JOBS: Dict[str, Dict[str, Any]] = {}
+# Preserves exact enriched user messages across multi-turn Tavus history for 90%+ Chicago KV-cache hits
+VOICE_TURN_PREFIX_CACHE: Dict[str, Dict[str, str]] = {}
+VOICE_SEEN_CITES: Dict[str, set] = {}
+# Optional one-flag switch to route live Tavus voice through DeepInfra (~0.55s TTFT) while keeping Chicago for Web Chat
+VOICE_LLM_FAST_DEEPINFRA = os.getenv("VOICE_LLM_FAST_DEEPINFRA", "0").strip().lower() in ("1", "true", "yes")
+_EARLY_OPENER_COMMA_RE = re.compile(
+    r"^(?:¡?(?:claro|perfecto|exacto|entendido|excelente|muy bien|buena idea|buen punto|"
+    r"es cierto|sin duda|tiene sentido|interesante|de acuerdo|totalmente|gracias|"
+    r"qué bien|que bien|qué buena idea|que buena idea|hola|súper|super|genial|excelente idea|excelente punto))[,;]$",
+    re.IGNORECASE,
+)
+
+
+def _short_voice_rag_note(hit: Dict[str, Any], max_chars: int = 80) -> str:
+    """Compact ~22-token Citation-RAG snippet for fast live voice prefill on Maxwell GPUs."""
+    raw_cite = str(hit.get("citation") or "").strip("[] ")
+    # Trim verbose parenthetical chapter subtitles from citation tag
+    short_cite = re.sub(r"\([^)]*\)", "", raw_cite)
+    short_cite = re.sub(r"\s+", " ", short_cite).strip(" ,;-")[:42]
+    snip = str(hit.get("snippet") or "").strip()[:max_chars].rstrip()
+    return f"{short_cite}: {snip}" if short_cite else snip
 
 
 @app.on_event("startup")
 def _startup_prewarm_chicago() -> None:
-    """Keep shared Chicago Dual-Titan VRAM runner (`consumer-llm`/`gim-llm`) permanently warm at boot."""
-    threading.Thread(target=prewarm_chicago_model, args=("camila", True), daemon=True).start()
+    """Keep dedicated Chicago Dual-Titan voice models (`consumer-llm-q4` + `gim-llm-q4`) permanently warm at boot."""
+    def _warm_both() -> None:
+        prewarm_chicago_model("camila", voice_mode=True)
+        prewarm_chicago_model("mateo", voice_mode=True)
+    threading.Thread(target=_warm_both, daemon=True).start()
 
 
 # =============================================================================
@@ -463,9 +490,10 @@ def bootstrap_portal_data():
 @app.get("/api/agents/v1/models")
 async def list_gateway_models():
     seen = []
-    for mid in (CONSUMER_LLM_MODEL, GIM_LLM_MODEL, DEEPINFRA_FALLBACK_MODEL, VISION_MODEL):
+    for mid in (CONSUMER_VOICE_LLM_MODEL, GIM_VOICE_LLM_MODEL, CONSUMER_LLM_MODEL, GIM_LLM_MODEL, DEEPINFRA_FALLBACK_MODEL, VISION_MODEL):
         if mid not in seen:
             seen.append(mid)
+    chicago_set = {CONSUMER_VOICE_LLM_MODEL, GIM_VOICE_LLM_MODEL, CONSUMER_LLM_MODEL, GIM_LLM_MODEL}
     return {
         "object": "list",
         "data": [
@@ -473,7 +501,7 @@ async def list_gateway_models():
                 "id": mid,
                 "object": "model",
                 "created": int(time.time()),
-                "owned_by": "chicago-dual-titan" if mid in (CONSUMER_LLM_MODEL, GIM_LLM_MODEL) else "deepinfra-fallback",
+                "owned_by": "chicago-dual-titan" if mid in chicago_set else "deepinfra-fallback",
             }
             for mid in seen
         ],
@@ -517,7 +545,7 @@ async def tavus_custom_llm_sse_gateway(request: Request):
     if active_room.get("session_id"):
         session = get_session(active_room["session_id"])
 
-    convo_turns = [m for m in norm_messages if m["role"] in ("user", "assistant")][-6:]
+    convo_turns = [m for m in norm_messages if m["role"] in ("user", "assistant")][-8:]
     last_user = ""
     for m in reversed(convo_turns):
         if m["role"] == "user":
@@ -551,11 +579,19 @@ async def tavus_custom_llm_sse_gateway(request: Request):
             sanitized_turns.append({"role": t["role"], "content": ct})
         convo_turns = sanitized_turns
 
-    # Keep system prompt 100% STATIC (~125 tokens) for 100% KV-cache hits & rapid TTFT on Chicago Dual-Titan
-    target_chicago_model = get_agent_chicago_model(agent_key)
+    # Route live voice to dedicated Q4_K_M LoRA (`consumer-llm-q4` / `gim-llm-q4`, num_ctx=2048)
+    # and keep system prompt + prior user turns byte-identical for 90%+ Chicago KV-cache hits!
+    target_chicago_model = get_agent_chicago_model(agent_key, voice_mode=True)
     static_sys_prompt = VOICE_COMPACT_PROMPTS.get(agent_key, VOICE_COMPACT_PROMPTS["camila"])
+
+    prefix_cache = VOICE_TURN_PREFIX_CACHE.setdefault(agent_key, {})
+    seen_cites = VOICE_SEEN_CITES.setdefault(agent_key, set())
+    if len(convo_turns) <= 1:
+        prefix_cache.clear()
+        seen_cites.clear()
+
     dyn_notes: List[str] = []
-    if session:
+    if session and len(convo_turns) <= 2:
         tname = (session.get("team_name") or "").strip()
         pname = (session.get("project_name") or "").strip()
         if tname and tname != "Equipo Anáhuac":
@@ -563,62 +599,72 @@ async def tavus_custom_llm_sse_gateway(request: Request):
         if pname:
             dyn_notes.append(f"Proyecto={pname}")
 
-    if clean_last_user and len(clean_last_user) >= 10:
-        user_history_blob = " ".join(m["content"] for m in convo_turns if m["role"] == "user")
+    # Selective sub-25ms FTS5 RAG on live voice (skips slow 420ms legacy fallback & avoids redundant Turn 2+ bloat!)
+    if clean_last_user and len(clean_last_user) >= 18:
         if agent.get("uses_inegi_sqlite"):
-            # Camila & Valeria: Specialized `consumer_citation_rag.db` (3,543 INEGI+pulse+GIM Ch.1-6) + live SQLite
             try:
-                c_hits = search_consumer_rag(user_history_blob, top_k=1)
-                if c_hits:
-                    dyn_notes.append(format_compact_rag_note(c_hits, max_chars_each=165))
-                else:
-                    rag_res = query_inegi_sqlite_for_ideation(user_history_blob, semester=int(agent["semester"]))
-                    b_list = rag_res.get("benchmarks") or []
-                    p_list = rag_res.get("pain_points") or []
-                    if b_list:
-                        b0 = b_list[0]
-                        dyn_notes.append(
-                            f"INEGI DENUE 2024 SCIAN {b0.get('scian_code')} ({b0.get('sector_name')}): "
-                            f"Mérida {b0.get('merida_units_per_100k')}/100k, arbitraje {b0.get('arbitrage_multiplier')}x"
-                        )
-                    elif p_list:
-                        p0 = p_list[0]
-                        dyn_notes.append(f"MexConsumerPulse 2025-2026 ({p0.get('city')}): {str(p0.get('title') or '')[:80]}")
+                c_hits = search_consumer_rag(clean_last_user, top_k=1)
+                if c_hits and float(c_hits[0].get("score") or 0) >= 15.0:
+                    cite_key = str(c_hits[0].get("citation") or "")
+                    if cite_key not in seen_cites:
+                        seen_cites.add(cite_key)
+                        dyn_notes.append(_short_voice_rag_note(c_hits[0], max_chars=80))
             except Exception:
                 pass
         else:
-            # Diego, Mateo, León, Alex: Specialized `gim_citation_rag.db` (632 bilingual pages GIM/GGI 3e)
             try:
-                g_hits = search_gim_rag(user_history_blob, top_k=1, prefer_lang="es")
-                if g_hits:
-                    dyn_notes.append(format_compact_rag_note(g_hits, max_chars_each=165))
+                g_hits = search_gim_rag(clean_last_user, top_k=1, prefer_lang="es")
+                if g_hits and float(g_hits[0].get("score") or 0) >= 15.0:
+                    cite_key = str(g_hits[0].get("citation") or "")
+                    if cite_key not in seen_cites:
+                        seen_cites.add(cite_key)
+                        dyn_notes.append(_short_voice_rag_note(g_hits[0], max_chars=80))
             except Exception:
                 pass
 
     if pii_hits:
-        dyn_notes.append(f"ALERTA PRIVACIDAD: retiraste {', '.join(pii_hits)}; indícales que no compartan teléfonos/correos")
+        dyn_notes.append(f"PRIVACIDAD: retiraste {', '.join(pii_hits)}; pide no compartir teléfonos/correos")
     if do_it_triggered:
         dyn_notes.append(
-            f"ALERTA HAZLO-POR-MI #{do_it_count}: responde sin regañar que si decides/escribes por ellos el jurado lo notará y da una pregunta guía"
+            f"HAZLO-POR-MI #{do_it_count}: responde sin regañar que si decides/escribes por ellos el jurado lo notará y da una pregunta guía"
         )
 
-    # Attach tiny dynamic note ONLY onto last user turn so the system prefix stays byte-identical for KV-cache!
-    gpu_turns = [dict(t) for t in convo_turns]
-    if dyn_notes:
-        for idx in range(len(gpu_turns) - 1, -1, -1):
-            if gpu_turns[idx]["role"] == "user":
-                gpu_turns[idx]["content"] = gpu_turns[idx]["content"] + f"\n[Contexto verificado: {' | '.join(dyn_notes)}]"
-                break
+    # Reconstruct exact prior enriched user turns from prefix_cache so Ollama NEVER busts KV-cache on Turn 2+!
+    last_user_idx = -1
+    for idx in range(len(convo_turns) - 1, -1, -1):
+        if convo_turns[idx]["role"] == "user":
+            last_user_idx = idx
+            break
+
+    gpu_turns: List[Dict[str, str]] = []
+    for idx, t in enumerate(convo_turns):
+        content = t["content"]
+        if t["role"] == "user":
+            if idx == last_user_idx:
+                if dyn_notes:
+                    enriched = content + f"\n[Dato: {' | '.join(dyn_notes)}]"
+                else:
+                    enriched = content
+                if len(prefix_cache) >= 24:
+                    prefix_cache.pop(next(iter(prefix_cache)))
+                prefix_cache[content] = enriched
+                content = enriched
+            elif content in prefix_cache:
+                content = prefix_cache[content]
+        gpu_turns.append({"role": t["role"], "content": content})
 
     upstream_messages = [{"role": "system", "content": static_sys_prompt}] + gpu_turns
-    max_toks = min(int(body.get("max_tokens") or 135), 155)
-    temp = float(body.get("temperature") or 0.42)
+    max_toks = min(int(body.get("max_tokens") or 85), 90)
+    temp = float(body.get("temperature") or 0.35)
 
     if stream:
         def _sse_gen() -> Generator[bytes, None, None]:
             collected_pieces: List[str] = []
             emitted = False
             first_tok_t: Optional[float] = None
+            first_clause_t: Optional[float] = None
+            clause_closed = False
+            cap_next_alpha = False
             used_provider = f"chicago:{target_chicago_model}"
             resp_model = target_chicago_model
             cid = f"chatcmpl-{uuid.uuid4().hex[:12]}"
@@ -626,10 +672,39 @@ async def tavus_custom_llm_sse_gateway(request: Request):
             saved_assistant = False
 
             def _emit_delta(delta_txt: str) -> Generator[bytes, None, None]:
-                nonlocal emitted, first_tok_t
+                nonlocal emitted, first_tok_t, first_clause_t, clause_closed, cap_next_alpha
                 clean_d = delta_txt.replace("**", "").replace("### ", "").replace("## ", "").replace("*", "")
                 if not clean_d:
                     return
+                # Grammatical opener comma -> period so Tavus TTS starts speaking on token #3 (~1.1s) instead of waiting 15 tokens!
+                if cap_next_alpha:
+                    for ci, ch in enumerate(clean_d):
+                        if ch.isalpha():
+                            clean_d = clean_d[:ci] + ch.upper() + clean_d[ci + 1:]
+                            cap_next_alpha = False
+                            break
+                if not clause_closed:
+                    so_far = "".join(collected_pieces) + clean_d
+                    if any(p in so_far for p in (".", "!", "?")):
+                        clause_closed = True
+                        if first_clause_t is None:
+                            first_clause_t = time.monotonic() - t_req_start
+                    elif "," in clean_d and len(so_far) <= 26:
+                        cand_before = so_far.split(",", 1)[0].strip() + ","
+                        if _EARLY_OPENER_COMMA_RE.match(cand_before):
+                            clean_d = clean_d.replace(",", ".", 1)
+                            clause_closed = True
+                            cap_next_alpha = True
+                            if first_clause_t is None:
+                                first_clause_t = time.monotonic() - t_req_start
+                            # Capitalize right away if next word is inside the same chunk
+                            dot_pos = clean_d.find(".")
+                            tail = clean_d[dot_pos + 1:]
+                            for ci, ch in enumerate(tail):
+                                if ch.isalpha():
+                                    clean_d = clean_d[:dot_pos + 1] + tail[:ci] + ch.upper() + tail[ci + 1:]
+                                    cap_next_alpha = False
+                                    break
                 if not emitted:
                     first_tok_t = time.monotonic() - t_req_start
                     role_chunk = {
@@ -646,16 +721,17 @@ async def tavus_custom_llm_sse_gateway(request: Request):
                 yield f"data: {json.dumps(c_obj, ensure_ascii=False)}\n\n".encode("utf-8")
 
             try:
-                # 1. PRIMARY: Chicago Dual-Titan Ollama (`consumer-llm` / `gim-llm`) with strict TTFT timeout
-                if LLM_PROVIDER == "chicago_titan":
+                # 1. PRIMARY: Chicago Dual-Titan Ollama (`consumer-llm-q4` / `gim-llm-q4`, num_ctx=2048)
+                if LLM_PROVIDER == "chicago_titan" and not VOICE_LLM_FAST_DEEPINFRA:
                     try:
                         for tok in stream_chicago_chat(
                             messages=upstream_messages,
                             model=target_chicago_model,
                             max_tokens=max_toks,
                             temperature=temp,
-                            connect_timeout=4.0,
-                            read_timeout=11.0,
+                            connect_timeout=3.5,
+                            read_timeout=10.0,
+                            num_ctx=CHICAGO_VOICE_NUM_CTX,
                         ):
                             yield from _emit_delta(tok)
                     except Exception as ch_exc:
@@ -712,7 +788,7 @@ async def tavus_custom_llm_sse_gateway(request: Request):
                     yield b"data: [DONE]\n\n"
                     total_t = time.monotonic() - t_req_start
                     print(
-                        f"[TAVUS-SSE] provider={used_provider} agent={agent_key} ttft={first_tok_t or 0:.2f}s total={total_t:.2f}s chars={len(full_reply)} ok=True",
+                        f"[TAVUS-SSE] provider={used_provider} agent={agent_key} ttft={first_tok_t or 0:.2f}s first_clause={first_clause_t or total_t:.2f}s total={total_t:.2f}s chars={len(full_reply)} ok=True",
                         flush=True,
                     )
                     return

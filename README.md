@@ -25,7 +25,7 @@ flowchart LR
     H <--> R2
     H <--> R3
 
-    H -->|"Primary via Tailscale<br/>(Warm HTTP/1.1 Pool)"| C["Chicago Dual-Titan Server (100.77.93.2:11434)<br/>Ollama · 24 GB VRAM (7.50 GB Pinned Forever)<br/>• consumer-llm (3B Q8_0 LoRA, 3.75 GB)<br/>• gim-llm (3B Q8_0 LoRA, 3.75 GB)"]
+    H -->|"Primary via Tailscale<br/>(Warm HTTP/1.1 Pool)"| C["Chicago Dual-Titan Server (100.77.93.2:11434)<br/>Ollama · 24 GB VRAM (12.12 GB Pinned Forever)<br/>• Live Voice (ctx=2048): consumer-llm-q4 & gim-llm-q4 (2.31 GB ea)<br/>• Web Chat (ctx=4096): consumer-llm & gim-llm Q8_0 (3.75 GB ea)"]
     H -.->|"Automatic Failover +<br/>Phase 2 Multi-Pass Video & Vision"| D["DeepInfra Serverless API<br/>• Qwen/Qwen2.5-72B-Instruct<br/>• google/gemma-4-26B-A4B-it (Vision)"]
 ```
 
@@ -121,20 +121,21 @@ Because Chicago's 2015 Dual GTX TITAN X cards (Maxwell, Compute Capability `5.2`
 
 All 6 Anáhuac Mayab agents and Tavus FastSync personas (`provision_six_tavus_personas.py --update`, leaving all sibling portals' protected personas untouched) were reprogrammed to route to **Chicago Dual-Titan primary + Hetzner Citation-RAG + automatic DeepInfra failover**:
 
-| # | Agent | Role & Semester | Tavus Persona / Replica | Chicago Primary Model | Local Hetzner Citation-RAG | Live Verified Speed (`Hetzner -> Chicago`) |
+| # | Agent | Role & Semester | Tavus Persona / Replica | Chicago Primary Models (Voice / Chat) | Local Hetzner Citation-RAG | Live Verified Speed (`Hetzner -> Chicago`) |
 |---|---|---|---|---|---|---|
-| 1 | **Camila** | Ideación · 2.º Sem. | `p66455923e54` (`Maya`) | **`consumer-llm`** (`Q8_0` LoRA) | `consumer_citation_rag.db` (`3,543`) + `anahuac_opportunity_register.db` (`1,559`) | Tavus SSE TTFT **`2.08–2.98s`** · Web Chat `38.20s` (0 failovers) |
-| 2 | **Valeria** | Ideación · 4.º Sem. | `pe8f5d8b6a41` (`Anna`) | **`consumer-llm`** (`Q8_0` LoRA) | `consumer_citation_rag.db` (`3,543`) + `anahuac_opportunity_register.db` (`1,559`) | Web Chat `37.22s` citing `[pulse-mexico.com, PAIN_0021]` (0 failovers) |
-| 3 | **Diego** | Coaching · 2.º Sem. | `pef09aad7c61` (`Lucas`) | **`gim-llm`** (`Q8_0` LoRA) | `gim_citation_rag.db` (`632` pp.) | Web Chat **`28.95s`** applying Ch. 2 Feature Subtraction (0 failovers) |
-| 4 | **Mateo** | Coaching · 4.º Sem. | `pfb02ba2e086` (`Mateo`) | **`gim-llm`** (`Q8_0` LoRA) | `gim_citation_rag.db` (`632` pp.) | Tavus SSE TTFT **`3.01–3.44s`** · Web Chat **`29.00s`** (0 failovers) |
-| 5 | **León** | Evaluador Fase 2 · 2.º | `p30c9cdf51e8` (`Daniel`) | **`gim-llm`** (`Q8_0` LoRA, voice/chat) | `gim_citation_rag.db` + Private DB | Live voice/chat on Chicago; 2–3 pass video rubric & Vision on DeepInfra (`4.0/5.00`, `delta=0.909`, `XLSX 9,391 B`, `Calib >= 80%`) |
-| 6 | **Alex** | Evaluadora Fase 2 · 4.º | `pf55e61da1af` (`Audrey`) | **`gim-llm`** (`Q8_0` LoRA, voice/chat) | `gim_citation_rag.db` + Private DB | Live voice/chat on Chicago; 2–3 pass video rubric & Vision on DeepInfra (with Chicago fallback) |
+| 1 | **Camila** | Ideación · 2.º Sem. | `p66455923e54` (`Maya`) | **`consumer-llm-q4`** (Voice) / **`consumer-llm`** `Q8_0` (Chat) | `consumer_citation_rag.db` (`3,543`) + `anahuac_opportunity_register.db` (`1,559`) | Voice SSE TTFT **`0.96–1.13s`** Turn 2+ (`1.77s` T1) · 1st clause **`1.35–1.50s`** · total `4.0–5.8s` (0 failovers) |
+| 2 | **Valeria** | Ideación · 4.º Sem. | `pe8f5d8b6a41` (`Anna`) | **`consumer-llm-q4`** (Voice) / **`consumer-llm`** `Q8_0` (Chat) | `consumer_citation_rag.db` (`3,543`) + `anahuac_opportunity_register.db` (`1,559`) | Same `consumer-llm-q4` low-patience voice stack; Web Chat citing `[pulse-mexico.com, PAIN_0021]` |
+| 3 | **Diego** | Coaching · 2.º Sem. | `pef09aad7c61` (`Lucas`) | **`gim-llm-q4`** (Voice) / **`gim-llm`** `Q8_0` (Chat) | `gim_citation_rag.db` (`632` pp.) | Same `gim-llm-q4` low-patience voice stack; Web Chat `28.95s` applying Ch. 2 Feature Subtraction |
+| 4 | **Mateo** | Coaching · 4.º Sem. | `pfb02ba2e086` (`Mateo`) | **`gim-llm-q4`** (Voice) / **`gim-llm`** `Q8_0` (Chat) | `gim_citation_rag.db` (`632` pp.) | Voice SSE TTFT **`1.16–1.17s`** Turn 2+ (`1.80s` T1) · 1st clause **`1.43–1.58s`** · total `4.3–5.6s` (0 failovers) |
+| 5 | **León** | Evaluador Fase 2 · 2.º | `p30c9cdf51e8` (`Daniel`) | **`gim-llm-q4`** (Voice) / **`gim-llm`** `Q8_0` (Chat) | `gim_citation_rag.db` + Private DB | Live voice/chat on Chicago; 2–3 pass video rubric & Vision on DeepInfra (`4.0/5.00`, `delta=0.909`, `XLSX 9,391 B`, `Calib >= 80%`) |
+| 6 | **Alex** | Evaluadora Fase 2 · 4.º | `pf55e61da1af` (`Audrey`) | **`gim-llm-q4`** (Voice) / **`gim-llm`** `Q8_0` (Chat) | `gim_citation_rag.db` + Private DB | Live voice/chat on Chicago; 2–3 pass video rubric & Vision on DeepInfra (with Chicago fallback) |
 
 ### Speed & Reliability Optimizations Implemented in `anahuac_six_agents/`
-- **Persistent HTTP/1.1 Keep-Alive Pool (`httpx.Client`):** Eliminates repeated `1.28s` Hetzner→Chicago Tailscale TCP handshakes across turns.
-- **Startup & `launch-room` Pre-Warming (`prewarm_chicago_model`):** Keeps static agent system prefixes hot in Chicago's KV-cache while Tavus WebRTC connects.
-- **100% Static Mexican-Spanish Prompts (`VOICE_COMPACT_PROMPTS`, `CHAT_COMPACT_PROMPTS`):** Explicit *"ustedes"* Mexican Spanish rules, with per-turn Citation-RAG snippets and PII/*"Hazlo por mí"* alerts appended strictly onto the last `user` turn so Ollama hits KV-cache on Turn #2+.
-- **Automatic DeepInfra Failover:** Seamless failover to `Qwen/Qwen2.5-72B-Instruct` if Chicago is offline or exceeds strict TTFT/chat deadlines (`11s` Tavus SSE TTFT, `42s` Web Chat), and direct DeepInfra routing for multi-pass Phase 2 video rubric grading + `gemma-4-26B` Vision keyframes so synchronous HTTP requests never hit Cloudflare's 100s timeout (`HTTP 524`).
+- **Dedicated Co-Resident Live-Voice LoRAs (`consumer-llm-q4` & `gim-llm-q4`, `num_ctx=2048`):** Both `Q4_K_M` voice models (`2.31 GB` each) stay permanently pinned in Chicago's `24 GB` VRAM alongside the `Q8_0` Web Chat models (`3.75 GB` each; **`12.12 GB / 24 GB`** total) — eliminating `num_ctx` reloads and KV-cache eviction between live voice and Web Chat.
+- **Multi-Turn KV-Cache Prefix Preservation (`VOICE_TURN_PREFIX_CACHE`) & Selective Sub-25 ms FTS5 RAG (`VOICE_SEEN_CITES`):** Reconstructs exact prior enriched user turns across Tavus replays so Ollama achieves **90%+ KV-cache hits** on Turn 2+ (cutting Camila Turn 3 TTFT from **`4.45s` → `1.13s`** and Turn 2 TTFT from **`2.80s` → `0.96s`**), skips redundant `420 ms` legacy SQLite scans on voice, and deduplicates per-topic `<80 char` RAG facts.
+- **Tavus FastSync `turn_taking_patience="low"` + Instant First-Clause TTS Trigger:** All 6 Tavus personas patched in-place (`perception_model="off"`, `tts_emotion_control=False`, `turn_taking_patience="low"`, `speculative_inference=False`, `max_tokens=95`), cutting `~0.6s` of silence wait; ultra-lean ~85-token `VOICE_COMPACT_PROMPTS` + grammatical early-opener comma-to-period streaming trigger Tavus TTS on token #3 (**`1.35–1.58s`** first clause; total reply `4.0–5.8s` instead of `11–28s`).
+- **Persistent HTTP/1.1 Keep-Alive Pool (`httpx.Client`) & Startup/Room Pre-Warming (`prewarm_chicago_model`):** Eliminates repeated Tailscale TCP handshakes and keeps both `consumer-llm-q4` and `gim-llm-q4` KV-caches hot at boot and on `launch-room`.
+- **Automatic DeepInfra Failover + Optional `VOICE_LLM_FAST_DEEPINFRA=1` Toggle:** Seamless failover to `Qwen/Qwen2.5-72B-Instruct` if Chicago is offline or exceeds strict TTFT/chat deadlines (`10s` Tavus SSE TTFT, `42s` Web Chat), direct DeepInfra routing for Phase 2 multi-pass video rubric + `gemma-4-26B` Vision, and an optional one-flag `VOICE_LLM_FAST_DEEPINFRA=1` toggle (~`0.55–0.65s` 1st-clause TTFT) for large live demos.
 - **Full Section 9 Verification (`test_six_agents_spec9.py "https://anahuac-agentes.com"`):** **100% PASS** across live health/bootstrap, all 7 simulated student profiles, PII redaction, 3× *"hazlo por mí"* → Minuta B8 alert, institutional PDF Minuta download (`108 KB`), all 6 Tavus gateways + live SSE streaming, León Phase 2 double-pass evaluator + Excel export + calibration, and explicit-confirmation May 2027 purge guardrail (`HTTP 400`).
 
 ---
